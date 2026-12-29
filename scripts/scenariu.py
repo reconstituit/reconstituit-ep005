@@ -13,10 +13,12 @@ a|N|Cu cinci ore mai devreme, cineva sunase la miliție. Știa tot.|un receptor 
 a|N|Asta e povestea unui zbor care n-avea voie să se ridice mai sus de un copac.|avionul trece razant; TITLU
 b|N|Pilotul e Aurel Popescu. Douăzeci și șapte de ani. Meseria lui: stropește culturile.|avionul lasă o dâră albă peste lan
 b|N|Avionul e un Antonov doi. Greoi, sovietic, cu două rânduri de aripi. Dar zboară încet, jos, și aterizează aproape oriunde.|modelul se construiește piesă cu piesă
+b|N|Optsprezece metri de la un vârf de aripă la celălalt. Un singur motor, de o mie de cai. Austriecii aveau să-i spună „bombardierul de sfeclă”.|linii de cotă se desenează pe avion
 b|N|Soția lui, Maria, are frați. Iar frații ei vor să plece din țară.|o masă de familie, siluete, o hartă sub farfurie
 b|N|În România lui Ceaușescu, granița se trece cu aprobare. Sau nu se trece.|sârma, turnul, reflectorul
 b|N|La început, Aurel spune nu. Dacă se află, își pierde slujba.|cana se oprește la jumătatea drumului
 b|N|Apoi spune da. Cu o singură înțelegere: pleacă toți cei care vor.|mâinile se strâng peste masă
+b|N|Mai rămâne drumul. Patru sute de kilometri. Peste toată Ungaria, care e tot țară comunistă.|harta: traseul pornește din Arad și se întinde spre vest
 b|N|În februarie, planul e gata. Îl știu șase familii. Timp de cinci luni, nimeni nu scoate un cuvânt.|calendarul, foaie cu foaie
 b|N|Aproape nimeni.|o perdea se mișcă la geamul vecin
 c|N|Problema nu e curajul. E benzina.|acul indicatorului tremură
@@ -24,15 +26,20 @@ c|N|Primește cam cinci sute de litri pe zi. Până în Austria îi trebuie pest
 c|N|Nu poate cere mai mult. Cineva ar întreba pentru ce.|un registru se închide
 c|N|Pe doi iulie, are noroc. Îl trimit să lucreze mai departe de bază. Și, pentru asta, primește mai multă benzină.|furtunul se umple, curge
 c|N|În seara aceea umple rezervoarele. Și dă de veste: mâine.|un bec se stinge, apoi al doilea, apoi al treilea
+c|N|Fiecare are voie o singură geantă. Tu ce ai pune în ea?|genți deschise pe un pat; o mână alege, pune la loc
+c|N|O viață întreagă rămâne în dulapuri. Nici vecinilor nu le spun la revedere.|o cheie se întoarce în ușă
 d|N|E două noaptea. La Reșița, un vecin ridică telefonul.|discul telefonului se întoarce
 d|N|Spune miliției că familia de alături pregătește o fugă.|umbra lui pe perete
 d|N|Îl trimit la ofițerul de serviciu. Pe la trei, repetă totul acolo.|pași pe un coridor gol
 d|N|Ofițerul sună la Securitate. I se răspunde că se iau măsuri.|al doilea telefon sună, cineva ridică
 d|N|Nu se ia niciuna.|receptorul stă în furcă, ceasul merge
+d|N|Pe câmpul de lângă Arad, nimeni nu știe de telefonul ăsta.|farurile unei mașini se sting lângă avion
+d|N|Între ei și închisoare e doar un ofițer care n-a ridicat încă receptorul a doua oară.|receptorul, aproape, nemișcat
 d|N|O spune chiar dosarul Securității. Când a venit șeful la birou, avionul era deja plecat.|dosarul se deschide; umbra avionului trece peste el
 e|N|Șase și cincizeci și cinci. Motorul s-a înecat de trei ori. A patra oară, prinde.|elicea devine cerc
 e|N|Cinci stau pe scaune. Ceilalți, pe podea și pe bagaje. Copiii mici, în brațe.|secțiune prin avion: 20 de siluete
 e|N|Avionul era făcut pentru paisprezece.|suspensiile se lasă
+e|N|Dacă nu se ridică de la prima încercare, a doua nu mai există.|roțile sar peste brazde, capătul câmpului se apropie
 e|N|Roțile se desprind.|umbra se desparte de roți
 f|N|Radarul vede ce zboară sus. Așa că Aurel zboară jos. Foarte jos.|fasciculul radarului trece pe deasupra
 f|N|Cinci metri. Zece. Cât un bloc cu trei etaje.|un bloc crește lângă avion, ca măsură
@@ -41,7 +48,11 @@ f|N|Granița rămâne în urmă. Nimeni nu trage.|sârma trece pe sub roți
 f|N|Dar grănicerii unguri l-au văzut. Notează direcția: Budapesta.|un creion scrie, avionul se micșorează în binoclu
 f|N|Și totuși, jos, pe câmp, oamenii ridică mâna și îl salută. Avioane la fel stropesc și la ei.|siluete care fac cu mâna
 f|N|Din avion, copiii le răspund.|mâini mici la geam
+f|N|Ăsta era tot planul lui. Să nu se ascundă. Să pară la muncă.|avionul trece peste un tractor, tractoristul nici nu ridică ochii
 g|N|Înăuntru miroase a chimicale. Copiilor li se face rău.|sticla aburită, o mamă ține un cap la piept
+g|N|Unul vomită, altul plânge. Adulții se uită la pământul care fuge la câțiva metri sub ei.|lanul curge pe sub geam
+g|N|Începe o ploaie măruntă. Dacă se întețește, pilotul nu mai vede stâlpii.|picături aleargă pe parbriz
+g|N|Se oprește.|cerul se deschide
 g|N|Harta lui Aurel ajunge doar până la Balaton. De acolo, se descurcă singuri.|harta se termină, degetul se oprește
 g|N|Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.|avionul urcă, fasciculul îl atinge
 g|N|Apoi, lângă lac, apare un elicopter.|un punct care crește
@@ -49,6 +60,8 @@ g|N|Se apropie. Tot mai mult.|palele taie lumina
 g|N|Și se întoarce din drum. Era unul de salvare.|elicopterul virează, crucea se vede
 h|N|Trec și a doua graniță. Acum trebuie doar să coboare.|dealuri verzi, un clopot
 h|N|Nu au unde. Se învârt aproape o oră deasupra Austriei.|cercuri pe hartă
+h|N|Maria avea să povestească planul: să coboare pe un câmp retras, să mănânce ceva și abia apoi să ceară azil.|un coș cu pâine, legat, pe podeaua avionului
+h|N|Numai că, după atâtea ture peste sat, îi văzuse toată lumea.|un copil arată spre cer; o mașină de poliție pornește
 h|N|Acul benzinei se lasă spre zero.|acul atinge marginea
 h|N|Trece încoace și încolo. O dată, chiar pe sub cablurile de înaltă tensiune.|cablurile trec peste cabină
 h|N|Primarul satului avea să spună că ultimele minute au fost cele mai rele.|oameni ies din case, privesc în sus
@@ -64,6 +77,7 @@ h|N|Mai târziu, Aurel e întrebat de ce a plecat. Răspunde cu un cuvânt.|un m
 h|A|[calm, quiet, certain] Libertate.|vântul prin porumb
 i|N|La București, povestea lor primește alt nume. Acțiunea „Piratul”.|ștampila cade pe un dosar
 i|N|Securitatea îi vrea înapoi. Ambasadorul cere extrădarea.|o mapă trece dintr-o mână în alta
+i|N|În presa din Vest se scrie despre ei în toată lumea. La Washington, la Viena, la Londra.|ziare care cad unul peste altul
 i|N|Austria îl judecă pe pilot. Fiindcă a luat avionul fără voie: trei luni, cu suspendare.|ciocănelul cade ușor
 i|N|Dar cancelarul Bruno Kreisky refuză să-i dea înapoi.|mapa se întoarce pe masă
 i|N|În România, sunt condamnați în lipsă. În jur de douăzeci de ani fiecare.|scaune goale într-o sală
@@ -77,6 +91,7 @@ j|N|Instructorul lui n-a crezut că a fost un accident. Noi n-am găsit nicio do
 j|N|Dosarul arată însă că Securitatea îl urmărise până acolo.|o foaie cu un punct pe harta Australiei
 j|N|Avionul cu care fugiseră s-a întors în România. Vreo șaptezeci de oameni l-au împins afară din porumb.|oameni împing aripile
 j|N|S-a întors gol.|scaunele goale, o jucărie pe podea
+j|N|Nouă ani mai târziu, granița s-a deschis. Azi, drumul acela îl faci cu buletinul.|bariera ridicată, mașini care trec fără să oprească
 j|N|Cinci scaune. Douăzeci de oameni. Și un singur drum, mai jos decât copacii.|avionul trece razant peste cameră, spre soare
 """
 def rows():
