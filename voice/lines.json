@@ -1,0 +1,527 @@
+[
+ {
+  "id": "e5a01",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "Trei iulie, o mie nouă sute optzeci. Un câmp de lângă Arad.",
+  "misca": "zorii; roua; o elice nemișcată"
+ },
+ {
+  "id": "e5a02",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "În avionul ăsta sunt cinci scaune. Urcă douăzeci de oameni.",
+  "misca": "siluete urcă pe rând pe ușa mică"
+ },
+ {
+  "id": "e5a03",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "Zece sunt copii și adolescenți. Cel mai mic n-are doi ani.",
+  "misca": "o mână mare trage o mână mică"
+ },
+ {
+  "id": "e5a04",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "Motorul pornește. Și se oprește.",
+  "misca": "elicea se rotește, tușește, stă"
+ },
+ {
+  "id": "e5a05",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "Încă o dată. Se oprește iar.",
+  "misca": "fum alb peste iarbă"
+ },
+ {
+  "id": "e5a06",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "În spatele lor, mașinile rămase în câmp. Drum înapoi nu mai e.",
+  "misca": "două Dacii goale, cu portierele închise"
+ },
+ {
+  "id": "e5a07",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "Cu cinci ore mai devreme, cineva sunase la miliție. Știa tot.",
+  "misca": "un receptor ridicat în întuneric"
+ },
+ {
+  "id": "e5a08",
+  "cap": "Cinci scaune",
+  "cine": "N",
+  "text": "Asta e povestea unui zbor care n-avea voie să se ridice mai sus de un copac.",
+  "misca": "avionul trece razant; TITLU"
+ },
+ {
+  "id": "e5b01",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "Pilotul e Aurel Popescu. Douăzeci și șapte de ani. Meseria lui: stropește culturile.",
+  "misca": "avionul lasă o dâră albă peste lan"
+ },
+ {
+  "id": "e5b02",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "Avionul e un Antonov doi. Greoi, sovietic, cu două rânduri de aripi. Dar zboară încet, jos, și aterizează aproape oriunde.",
+  "misca": "modelul se construiește piesă cu piesă"
+ },
+ {
+  "id": "e5b03",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "Soția lui, Maria, are frați. Iar frații ei vor să plece din țară.",
+  "misca": "o masă de familie, siluete, o hartă sub farfurie"
+ },
+ {
+  "id": "e5b04",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "În România lui Ceaușescu, granița se trece cu aprobare. Sau nu se trece.",
+  "misca": "sârma, turnul, reflectorul"
+ },
+ {
+  "id": "e5b05",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "La început, Aurel spune nu. Dacă se află, își pierde slujba.",
+  "misca": "cana se oprește la jumătatea drumului"
+ },
+ {
+  "id": "e5b06",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "Apoi spune da. Cu o singură înțelegere: pleacă toți cei care vor.",
+  "misca": "mâinile se strâng peste masă"
+ },
+ {
+  "id": "e5b07",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "În februarie, planul e gata. Îl știu șase familii. Timp de cinci luni, nimeni nu scoate un cuvânt.",
+  "misca": "calendarul, foaie cu foaie"
+ },
+ {
+  "id": "e5b08",
+  "cap": "Șase familii",
+  "cine": "N",
+  "text": "Aproape nimeni.",
+  "misca": "o perdea se mișcă la geamul vecin"
+ },
+ {
+  "id": "e5c01",
+  "cap": "Benzina",
+  "cine": "N",
+  "text": "Problema nu e curajul. E benzina.",
+  "misca": "acul indicatorului tremură"
+ },
+ {
+  "id": "e5c02",
+  "cap": "Benzina",
+  "cine": "N",
+  "text": "Primește cam cinci sute de litri pe zi. Până în Austria îi trebuie peste șase sute cincizeci.",
+  "misca": "două butoaie; al doilea nu se umple"
+ },
+ {
+  "id": "e5c03",
+  "cap": "Benzina",
+  "cine": "N",
+  "text": "Nu poate cere mai mult. Cineva ar întreba pentru ce.",
+  "misca": "un registru se închide"
+ },
+ {
+  "id": "e5c04",
+  "cap": "Benzina",
+  "cine": "N",
+  "text": "Pe doi iulie, are noroc. Îl trimit să lucreze mai departe de bază. Și, pentru asta, primește mai multă benzină.",
+  "misca": "furtunul se umple, curge"
+ },
+ {
+  "id": "e5c05",
+  "cap": "Benzina",
+  "cine": "N",
+  "text": "În seara aceea umple rezervoarele. Și dă de veste: mâine.",
+  "misca": "un bec se stinge, apoi al doilea, apoi al treilea"
+ },
+ {
+  "id": "e5d01",
+  "cap": "Două noaptea",
+  "cine": "N",
+  "text": "E două noaptea. La Reșița, un vecin ridică telefonul.",
+  "misca": "discul telefonului se întoarce"
+ },
+ {
+  "id": "e5d02",
+  "cap": "Două noaptea",
+  "cine": "N",
+  "text": "Spune miliției că familia de alături pregătește o fugă.",
+  "misca": "umbra lui pe perete"
+ },
+ {
+  "id": "e5d03",
+  "cap": "Două noaptea",
+  "cine": "N",
+  "text": "Îl trimit la ofițerul de serviciu. Pe la trei, repetă totul acolo.",
+  "misca": "pași pe un coridor gol"
+ },
+ {
+  "id": "e5d04",
+  "cap": "Două noaptea",
+  "cine": "N",
+  "text": "Ofițerul sună la Securitate. I se răspunde că se iau măsuri.",
+  "misca": "al doilea telefon sună, cineva ridică"
+ },
+ {
+  "id": "e5d05",
+  "cap": "Două noaptea",
+  "cine": "N",
+  "text": "Nu se ia niciuna.",
+  "misca": "receptorul stă în furcă, ceasul merge"
+ },
+ {
+  "id": "e5d06",
+  "cap": "Două noaptea",
+  "cine": "N",
+  "text": "O spune chiar dosarul Securității. Când a venit șeful la birou, avionul era deja plecat.",
+  "misca": "dosarul se deschide; umbra avionului trece peste el"
+ },
+ {
+  "id": "e5e01",
+  "cap": "A patra oară",
+  "cine": "N",
+  "text": "Șase și cincizeci și cinci. Motorul s-a înecat de trei ori. A patra oară, prinde.",
+  "misca": "elicea devine cerc"
+ },
+ {
+  "id": "e5e02",
+  "cap": "A patra oară",
+  "cine": "N",
+  "text": "Cinci stau pe scaune. Ceilalți, pe podea și pe bagaje. Copiii mici, în brațe.",
+  "misca": "secțiune prin avion: 20 de siluete"
+ },
+ {
+  "id": "e5e03",
+  "cap": "A patra oară",
+  "cine": "N",
+  "text": "Avionul era făcut pentru paisprezece.",
+  "misca": "suspensiile se lasă"
+ },
+ {
+  "id": "e5e04",
+  "cap": "A patra oară",
+  "cine": "N",
+  "text": "Roțile se desprind.",
+  "misca": "umbra se desparte de roți"
+ },
+ {
+  "id": "e5f01",
+  "cap": "Sub copaci",
+  "cine": "N",
+  "text": "Radarul vede ce zboară sus. Așa că Aurel zboară jos. Foarte jos.",
+  "misca": "fasciculul radarului trece pe deasupra"
+ },
+ {
+  "id": "e5f02",
+  "cap": "Sub copaci",
+  "cine": "N",
+  "text": "Cinci metri. Zece. Cât un bloc cu trei etaje.",
+  "misca": "un bloc crește lângă avion, ca măsură"
+ },
+ {
+  "id": "e5f03",
+  "cap": "Sub copaci",
+  "cine": "N",
+  "text": "La înălțimea asta, un stâlp poate să te oprească.",
+  "misca": "un stâlp trece pe lângă aripă"
+ },
+ {
+  "id": "e5f04",
+  "cap": "Sub copaci",
+  "cine": "N",
+  "text": "Granița rămâne în urmă. Nimeni nu trage.",
+  "misca": "sârma trece pe sub roți"
+ },
+ {
+  "id": "e5f05",
+  "cap": "Sub copaci",
+  "cine": "N",
+  "text": "Dar grănicerii unguri l-au văzut. Notează direcția: Budapesta.",
+  "misca": "un creion scrie, avionul se micșorează în binoclu"
+ },
+ {
+  "id": "e5f06",
+  "cap": "Sub copaci",
+  "cine": "N",
+  "text": "Și totuși, jos, pe câmp, oamenii ridică mâna și îl salută. Avioane la fel stropesc și la ei.",
+  "misca": "siluete care fac cu mâna"
+ },
+ {
+  "id": "e5f07",
+  "cap": "Sub copaci",
+  "cine": "N",
+  "text": "Din avion, copiii le răspund.",
+  "misca": "mâini mici la geam"
+ },
+ {
+  "id": "e5g01",
+  "cap": "Harta se termină",
+  "cine": "N",
+  "text": "Înăuntru miroase a chimicale. Copiilor li se face rău.",
+  "misca": "sticla aburită, o mamă ține un cap la piept"
+ },
+ {
+  "id": "e5g02",
+  "cap": "Harta se termină",
+  "cine": "N",
+  "text": "Harta lui Aurel ajunge doar până la Balaton. De acolo, se descurcă singuri.",
+  "misca": "harta se termină, degetul se oprește"
+ },
+ {
+  "id": "e5g03",
+  "cap": "Harta se termină",
+  "cine": "N",
+  "text": "Un deal nu se poate ocoli. Trebuie să urce. Pentru câteva clipe, radarul îl poate vedea.",
+  "misca": "avionul urcă, fasciculul îl atinge"
+ },
+ {
+  "id": "e5g04",
+  "cap": "Harta se termină",
+  "cine": "N",
+  "text": "Apoi, lângă lac, apare un elicopter.",
+  "misca": "un punct care crește"
+ },
+ {
+  "id": "e5g05",
+  "cap": "Harta se termină",
+  "cine": "N",
+  "text": "Se apropie. Tot mai mult.",
+  "misca": "palele taie lumina"
+ },
+ {
+  "id": "e5g06",
+  "cap": "Harta se termină",
+  "cine": "N",
+  "text": "Și se întoarce din drum. Era unul de salvare.",
+  "misca": "elicopterul virează, crucea se vede"
+ },
+ {
+  "id": "e5h01",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Trec și a doua graniță. Acum trebuie doar să coboare.",
+  "misca": "dealuri verzi, un clopot"
+ },
+ {
+  "id": "e5h02",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Nu au unde. Se învârt aproape o oră deasupra Austriei.",
+  "misca": "cercuri pe hartă"
+ },
+ {
+  "id": "e5h03",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Acul benzinei se lasă spre zero.",
+  "misca": "acul atinge marginea"
+ },
+ {
+  "id": "e5h04",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Trece încoace și încolo. O dată, chiar pe sub cablurile de înaltă tensiune.",
+  "misca": "cablurile trec peste cabină"
+ },
+ {
+  "id": "e5h05",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Primarul satului avea să spună că ultimele minute au fost cele mai rele.",
+  "misca": "oameni ies din case, privesc în sus"
+ },
+ {
+  "id": "e5h06",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Vede o fâșie de iarbă, între lanuri de porumb. E udă.",
+  "misca": "picături pe fire, roata coboară"
+ },
+ {
+  "id": "e5h07",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Roțile ating. Avionul alunecă, intră în porumb și aproape se răstoarnă.",
+  "misca": "tulpinile se culcă, coada se ridică și cade"
+ },
+ {
+  "id": "e5h08",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Apoi, liniște.",
+  "misca": "o frunză de porumb cade pe aripă"
+ },
+ {
+  "id": "e5h09",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Țăranii aleargă spre avion. Dinăuntru, un bărbat întreabă:",
+  "misca": "ușa se crapă"
+ },
+ {
+  "id": "e5h10",
+  "cap": "Porumbul",
+  "cine": "B",
+  "text": "[anxious, out of breath] Suntem în Austria?",
+  "misca": "o față în umbră"
+ },
+ {
+  "id": "e5h11",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Erau.",
+  "misca": "soarele intră în cabină"
+ },
+ {
+  "id": "e5h12",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Douăzeci de oameni coboară în porumb. Istoviți, dar bine.",
+  "misca": "coboară unul câte unul"
+ },
+ {
+  "id": "e5h13",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Fermierul a povestit că au scos o sticlă și au sărbătorit. Satul le-a dat copiilor de mâncare, la han.",
+  "misca": "o sticlă trece din mână în mână"
+ },
+ {
+  "id": "e5h14",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Mai târziu, Aurel e întrebat de ce a plecat. Răspunde cu un cuvânt.",
+  "misca": "un microfon, el din spate"
+ },
+ {
+  "id": "e5h15",
+  "cap": "Porumbul",
+  "cine": "A",
+  "text": "[calm, quiet, certain] Libertate.",
+  "misca": "vântul prin porumb"
+ },
+ {
+  "id": "e5i01",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "La București, povestea lor primește alt nume. Acțiunea „Piratul”.",
+  "misca": "ștampila cade pe un dosar"
+ },
+ {
+  "id": "e5i02",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "Securitatea îi vrea înapoi. Ambasadorul cere extrădarea.",
+  "misca": "o mapă trece dintr-o mână în alta"
+ },
+ {
+  "id": "e5i03",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "Austria îl judecă pe pilot. Fiindcă a luat avionul fără voie: trei luni, cu suspendare.",
+  "misca": "ciocănelul cade ușor"
+ },
+ {
+  "id": "e5i04",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "Dar cancelarul Bruno Kreisky refuză să-i dea înapoi.",
+  "misca": "mapa se întoarce pe masă"
+ },
+ {
+  "id": "e5i05",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "În România, sunt condamnați în lipsă. În jur de douăzeci de ani fiecare.",
+  "misca": "scaune goale într-o sală"
+ },
+ {
+  "id": "e5i06",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "Rudelor rămase le scotocesc casele. Le opresc scrisorile. Le iau fotografiile de familie: o sută douăzeci și una.",
+  "misca": "fotografii care cad într-o cutie"
+ },
+ {
+  "id": "e5i07",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "Una dintre scrisori e a unui adolescent din avion. Scria acasă cum e dincolo. A rămas în arhiva Securității.",
+  "misca": "plicul se deschide cu abur"
+ },
+ {
+  "id": "e5i08",
+  "cap": "Piratul",
+  "cine": "N",
+  "text": "Iar unul dintre frați zburase doar cu cei doi copii. Soția lui rămăsese acasă.",
+  "misca": "două farfurii, un scaun gol"
+ },
+ {
+  "id": "e5j01",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "În octombrie, pleacă toți în Australia.",
+  "misca": "un avion mare, seara"
+ },
+ {
+  "id": "e5j02",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "Aurel zboară mai departe. Tot jos. Tot deasupra câmpurilor.",
+  "misca": "un avion de stropit peste un lan galben"
+ },
+ {
+  "id": "e5j03",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "Pe șase noiembrie, o mie nouă sute optzeci și șase, avionul lui se prăbușește lângă Ballarat. Avea treizeci și trei de ani.",
+  "misca": "umbra avionului se oprește pe iarbă"
+ },
+ {
+  "id": "e5j04",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "Instructorul lui n-a crezut că a fost un accident. Noi n-am găsit nicio dovadă că a fost altceva.",
+  "misca": "un caiet de zbor se închide"
+ },
+ {
+  "id": "e5j05",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "Dosarul arată însă că Securitatea îl urmărise până acolo.",
+  "misca": "o foaie cu un punct pe harta Australiei"
+ },
+ {
+  "id": "e5j06",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "Avionul cu care fugiseră s-a întors în România. Vreo șaptezeci de oameni l-au împins afară din porumb.",
+  "misca": "oameni împing aripile"
+ },
+ {
+  "id": "e5j07",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "S-a întors gol.",
+  "misca": "scaunele goale, o jucărie pe podea"
+ },
+ {
+  "id": "e5j08",
+  "cap": "Mai departe",
+  "cine": "N",
+  "text": "Cinci scaune. Douăzeci de oameni. Și un singur drum, mai jos decât copacii.",
+  "misca": "avionul trece razant peste cameră, spre soare"
+ }
+]
