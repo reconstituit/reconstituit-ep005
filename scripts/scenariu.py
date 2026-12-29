@@ -27,7 +27,7 @@ c|N|Nu poate cere mai mult. Cineva ar întreba pentru ce.|un registru se închid
 c|N|Pe doi iulie, are noroc. Îl trimit să lucreze mai departe de bază. Și, pentru asta, primește mai multă benzină.|furtunul se umple, curge
 c|N|În seara aceea umple rezervoarele. Și dă de veste: mâine.|un bec se stinge, apoi al doilea, apoi al treilea
 c|N|Fiecare are voie o singură geantă. Tu ce ai pune în ea?|genți deschise pe un pat; o mână alege, pune la loc
-c|N|O viață întreagă rămâne în dulapuri. Nici vecinilor nu le spun la revedere.|o cheie se întoarce în ușă
+c|N|O viață întreagă rămâne în dulapuri.|o cheie se întoarce în ușă
 d|N|E două noaptea. La Reșița, un vecin ridică telefonul.|discul telefonului se întoarce
 d|N|Spune miliției că familia de alături pregătește o fugă.|umbra lui pe perete
 d|N|Îl trimit la ofițerul de serviciu. Pe la trei, repetă totul acolo.|pași pe un coridor gol
@@ -50,7 +50,7 @@ f|N|Și totuși, jos, pe câmp, oamenii ridică mâna și îl salută. Avioane l
 f|N|Din avion, copiii le răspund.|mâini mici la geam
 f|N|Ăsta era tot planul lui. Să nu se ascundă. Să pară la muncă.|avionul trece peste un tractor, tractoristul nici nu ridică ochii
 g|N|Înăuntru miroase a chimicale. Copiilor li se face rău.|sticla aburită, o mamă ține un cap la piept
-g|N|Unul vomită, altul plânge. Adulții se uită la pământul care fuge la câțiva metri sub ei.|lanul curge pe sub geam
+g|N|Cei mari se uită pe geam, la pământul care fuge la câțiva metri sub ei.|lanul curge pe sub geam
 g|N|Începe o ploaie măruntă. Dacă se întețește, pilotul nu mai vede stâlpii.|picături aleargă pe parbriz
 g|N|Se oprește.|cerul se deschide
 g|N|Harta lui Aurel ajunge doar până la Balaton. De acolo, se descurcă singuri.|harta se termină, degetul se oprește
@@ -75,6 +75,8 @@ h|N|Douăzeci de oameni coboară în porumb. Istoviți, dar bine.|coboară unul 
 h|N|Fermierul a povestit că au scos o sticlă și au sărbătorit. Satul le-a dat copiilor de mâncare, la han.|o sticlă trece din mână în mână
 h|N|Mai târziu, Aurel e întrebat de ce a plecat. Răspunde cu un cuvânt.|un microfon, el din spate
 h|A|[calm, quiet, certain] Libertate.|vântul prin porumb
+h|N|Una dintre familii dă un telefon în România. Unor vecini, prieteni buni. Să le spună că au ajuns cu bine.|o cabină telefonică luminată, noaptea; disc care se întoarce
+h|N|Erau chiar vecinii care sunaseră la miliție.|același receptor din noaptea fugii, același perete
 i|N|La București, povestea lor primește alt nume. Acțiunea „Piratul”.|ștampila cade pe un dosar
 i|N|Securitatea îi vrea înapoi. Ambasadorul cere extrădarea.|o mapă trece dintr-o mână în alta
 i|N|În presa din Vest se scrie despre ei în toată lumea. La Washington, la Viena, la Londra.|ziare care cad unul peste altul

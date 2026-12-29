@@ -53,7 +53,7 @@
   _un bec se stinge, apoi al doilea, apoi al treilea_
 - `e5c06` Fiecare are voie o singură geantă. Tu ce ai pune în ea?
   _genți deschise pe un pat; o mână alege, pune la loc_
-- `e5c07` O viață întreagă rămâne în dulapuri. Nici vecinilor nu le spun la revedere.
+- `e5c07` O viață întreagă rămâne în dulapuri.
   _o cheie se întoarce în ușă_
 
 ## Două noaptea
@@ -107,7 +107,7 @@
 ## Harta se termină
 - `e5g01` Înăuntru miroase a chimicale. Copiilor li se face rău.
   _sticla aburită, o mamă ține un cap la piept_
-- `e5g02` Unul vomită, altul plânge. Adulții se uită la pământul care fuge la câțiva metri sub ei.
+- `e5g02` Cei mari se uită pe geam, la pământul care fuge la câțiva metri sub ei.
   _lanul curge pe sub geam_
 - `e5g03` Începe o ploaie măruntă. Dacă se întețește, pilotul nu mai vede stâlpii.
   _picături aleargă pe parbriz_
@@ -159,6 +159,10 @@
   _un microfon, el din spate_
 - `e5h17` [calm, quiet, certain] Libertate.
   _vântul prin porumb_
+- `e5h18` Una dintre familii dă un telefon în România. Unor vecini, prieteni buni. Să le spună că au ajuns cu bine.
+  _o cabină telefonică luminată, noaptea; disc care se întoarce_
+- `e5h19` Erau chiar vecinii care sunaseră la miliție.
+  _același receptor din noaptea fugii, același perete_
 
 ## Piratul
 - `e5i01` La București, povestea lor primește alt nume. Acțiunea „Piratul”.

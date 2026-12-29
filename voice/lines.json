@@ -171,7 +171,7 @@
   "id": "e5c07",
   "cap": "Benzina",
   "cine": "N",
-  "text": "O viață întreagă rămâne în dulapuri. Nici vecinilor nu le spun la revedere.",
+  "text": "O viață întreagă rămâne în dulapuri.",
   "misca": "o cheie se întoarce în ușă"
  },
  {
@@ -332,7 +332,7 @@
   "id": "e5g02",
   "cap": "Harta se termină",
   "cine": "N",
-  "text": "Unul vomită, altul plânge. Adulții se uită la pământul care fuge la câțiva metri sub ei.",
+  "text": "Cei mari se uită pe geam, la pământul care fuge la câțiva metri sub ei.",
   "misca": "lanul curge pe sub geam"
  },
  {
@@ -502,6 +502,20 @@
   "cine": "A",
   "text": "[calm, quiet, certain] Libertate.",
   "misca": "vântul prin porumb"
+ },
+ {
+  "id": "e5h18",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Una dintre familii dă un telefon în România. Unor vecini, prieteni buni. Să le spună că au ajuns cu bine.",
+  "misca": "o cabină telefonică luminată, noaptea; disc care se întoarce"
+ },
+ {
+  "id": "e5h19",
+  "cap": "Porumbul",
+  "cine": "N",
+  "text": "Erau chiar vecinii care sunaseră la miliție.",
+  "misca": "același receptor din noaptea fugii, același perete"
  },
  {
   "id": "e5i01",

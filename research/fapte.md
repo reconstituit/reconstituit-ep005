@@ -12,6 +12,7 @@
 | „Suntem în Austria?” (întrebarea unui bărbat din avion); copiii hrăniți la han; răspunsul „libertate” | Washington Post; Reuters |
 | Acțiunea „Piratul”; cererea de extrădare 14–15 iulie; Graz: 3 luni cu suspendare; Kreisky refuză; în România ~20 de ani în lipsă (27 mart. 1982); 121 de fotografii, peste 30 de scrisori | Historia |
 | Australia din octombrie 1980; Aurel Popescu moare pe 6 nov. 1986, lângă Ballarat; instructorul exclude accidentul | Historia, Adevărul |
+| După aterizare, familia Cioară își sună vecinii și prietenii (familia Cioancă) ca să le spună că au ajuns cu bine; din aceeași familie venise denunțul | Adevărul (introducerea), Historia (nota Securității) |
 ## Contradicții, tratate ca atare
 - Durata: ~2 ore (WaPo) sau ~3 ore (Reuters) → nu spunem durata. Copiii: 10 (AP) / 8 + 2 adolescenți (WaPo) → „copii și adolescenți”.
 ## Nu intră în film
