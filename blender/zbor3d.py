@@ -8,15 +8,19 @@ UNGHI={
 "m_an2_motor":("m_an2_constr",4.2,lambda t,x,y,z:((8.4-.4*t,-4.6+.3*t,3.1),(2.0,0,2.7),34),0,0),
 "m_an2_coada":("m_an2_decolare",.8,lambda t,x,y,z:((x-16,-3.8,2.2),(x+6,0,2.4),28),0,0),
 "m_an2_roti":("m_an2_decolare",2.0,lambda t,x,y,z:((x+3.6,-5.0,.7),(x-.2,-.8,.8),30),0,0),
-"m_an2_desprinde":("m_an2_decolare",3.2,lambda t,x,y,z:((132,-13,1.3),(x,0,z+1.0),30),0,0),
+"m_an2_desprinde":("m_an2_decolare",3.2,lambda t,x,y,z:((x+3.5-.5*t,-8.6,.55),(x-.3,0,z+.55),27),0,0),
 "m_an2_umbra":("m_an2_jos",.5,lambda t,x,y,z:((x-20,-10,z+15),(x+6,-3,0),28),0,0),
 "m_an2_lateral":("m_an2_jos",.6,lambda t,x,y,z:((x-10+1.2*t,-18,z+2.2),(x-1.5,0,z+.1),30),0,0),
 "m_an2_cerc":("m_an2_jos",1.5,lambda t,x,y,z:((x+13,-15,z-6),(x,0,z+.3),30),24,11),
-"m_an2_sub_fir":("m_an2_cabluri",2.4,lambda t,x,y,z:((190,-9,2.4),(x,0,z+2.8),24),0,0),
+"m_an2_sub_fir":("m_an2_cabluri",2.4,lambda t,x,y,z:((190,-9,2.4),(x,0,z+2.8),24),0,1.2),
 "m_an2_ating":("m_an2_porumb",0,lambda t,x,y,z:((x+5,-10.8,1.2),(x-.6,0,1.7),27),0,0),
 "m_an2_porumb2":("m_an2_porumb",2.9,lambda t,x,y,z:((43,5.5,3.3),(x,y,2.0),28),0,0),
 "m_an2_final":("m_an2_jos",0,lambda t,x,y,z:((x-20,3.2,z-.7),(x+10,0,z+1.4),27),0,0),
-"m_an2_titlu":("m_an2_razant",0,lambda t,x,y,z:((52,-25,2.6),(x,0,z+.6),26),0,0)}
+"m_an2_titlu":("m_an2_razant",.4,lambda t,x,y,z:((66,-29,3.0),(x+4,0,z-1.2),22),0,9.5),
+"m_an2_peste":("m_an2_jos",.3,lambda t,x,y,z:((x+9-2.2*t,-31,3.6),(x+1,0,z-3.6),27),0,7.5),
+"m_an2_merge":("m_an2_porn",30,lambda t,x,y,z:((8.4-.3*t,5.2,1.0),(.5,.5,2.7),29),0,0),
+"m_an2_asambl":("m_an2_constr",0,lambda t,x,y,z:((14.6-.5*t,-12.6+.5*t,4.0),(-2.2,0,2.5),32),0,0),
+"m_an2_stropit":("m_an2_jos",.4,lambda t,x,y,z:((x+14.5-1.5*t,-15,6.6),(x-4,0,z-1.6),25),0,5.2)}
 NUME=os.environ.get("PLAN","m_an2_jos"); VERT=NUME.endswith("_v"); PL=NUME[:-2] if VERT else NUME; BZ,OFF,NC,RUL,SUS=UNGHI.get(PL,(PL,0,None,0,0)); PL=BZ; os.environ["PLAN"]="m_racheta"
 import maine as K, racheta3d as Q, an2 as A
 from mathutils import Vector as V, noise
@@ -94,6 +98,12 @@ def norisor(nume,col,dens,dim):
     m=D.materials.new(nume); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); o=nod(nt,"ShaderNodeOutputMaterial"); pv=nod(nt,"ShaderNodeVolumePrincipled"); pv.inputs["Color"].default_value=(*col,1); pv.inputs["Anisotropy"].default_value=.3; nt.links.new(pv.outputs[0],o.inputs["Volume"]); tc=nod(nt,"ShaderNodeTexCoord"); n=nod(nt,"ShaderNodeTexNoise",noise_dimensions="4D"); n.name="N"; n.inputs["Scale"].default_value=2.6; n.inputs["Detail"].default_value=7; nt.links.new(tc.outputs["Object"],n.inputs["Vector"]); ln=nod(nt,"ShaderNodeVectorMath",operation="LENGTH"); nt.links.new(tc.outputs["Object"],ln.inputs[0])
     a=nod(nt,"ShaderNodeMath",operation="MULTIPLY_ADD"); a.inputs[1].default_value=-1.7; a.inputs[2].default_value=1.55; nt.links.new(n.outputs[0],a.inputs[0]); s=nod(nt,"ShaderNodeMath",operation="SUBTRACT"); nt.links.new(a.outputs[0],s.inputs[0]); nt.links.new(ln.outputs["Value"],s.inputs[1]); mx=nod(nt,"ShaderNodeMath",operation="MAXIMUM"); mx.inputs[1].default_value=0; nt.links.new(s.outputs[0],mx.inputs[0]); k=nod(nt,"ShaderNodeMath",operation="MULTIPLY"); k.name="K"; k.inputs[1].default_value=dens; nt.links.new(mx.outputs[0],k.inputs[0]); nt.links.new(k.outputs[0],pv.inputs["Density"])
     bpy.ops.mesh.primitive_cube_add(size=2); b=bpy.context.object; b.scale=dim; b.data.materials.append(m); return b,m
+def ceata_strop(nume,dim):
+    """dâra de stropit: con de ceață care se lărgește și se stinge în spate și jos (în spațiul obiectului: x=1 la aripă)"""
+    m=D.materials.new(nume); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear(); L=nt.links.new; M=lambda op,a,b=None,c=None: (lambda n:[L(v,n.inputs[i]) if hasattr(v,"links") or not isinstance(v,(int,float)) else setattr(n.inputs[i],"default_value",v) for i,v in enumerate((a,b,c)) if v is not None] and n.outputs[0])(nod(nt,"ShaderNodeMath",operation=op))
+    o=nod(nt,"ShaderNodeOutputMaterial"); pv=nod(nt,"ShaderNodeVolumePrincipled"); pv.inputs["Color"].default_value=(.97,.98,1,1); pv.inputs["Emission Color"].default_value=(.92,.96,1,1); L(pv.outputs[0],o.inputs["Volume"]); tc=nod(nt,"ShaderNodeTexCoord"); sp=nod(nt,"ShaderNodeSeparateXYZ"); L(tc.outputs["Object"],sp.inputs[0]); n=nod(nt,"ShaderNodeTexNoise",noise_dimensions="4D"); n.name="N"; n.inputs["Scale"].default_value=3.; n.inputs["Detail"].default_value=6; L(tc.outputs["Object"],n.inputs["Vector"])
+    x,y,z=sp.outputs; u=M("MULTIPLY",M("SUBTRACT",1.,x),.5); raza=M("MULTIPLY_ADD",u,.80,.10); zc=M("MULTIPLY_ADD",u,-.62,.72); d=M("SQRT",M("ADD",M("POWER",M("ABSOLUTE",y),2.),M("POWER",M("ABSOLUTE",M("SUBTRACT",z,zc)),2.))); f=M("MAXIMUM",M("SUBTRACT",1.,M("DIVIDE",d,raza)),0.); f=M("MULTIPLY",f,M("MAXIMUM",M("SUBTRACT",1.,u),0.)); f=M("MULTIPLY",f,M("MAXIMUM",M("MULTIPLY_ADD",n.outputs[0],2.4,-.55),0.)); k=nod(nt,"ShaderNodeMath",operation="MULTIPLY"); k.name="K"; L(f,k.inputs[0]); L(k.outputs[0],pv.inputs["Density"]); L(M("MULTIPLY",k.outputs[0],.75),pv.inputs["Emission Strength"])
+    bpy.ops.mesh.primitive_cube_add(size=2); b=bpy.context.object; b.scale=dim; b.data.materials.append(m); return b,m
 def lume(corid,porumb=True):
     """câmpurile din Banat/Panonia: benzi mari, copaci pe margini; corid = funcție (x,y)->fel aproape de cameră"""
     mat_sol("s_grau",(.34,.24,.09),(.50,.37,.15),.5); mat_sol("s_miriste",(.36,.28,.14),(.48,.38,.20),.35); mat_sol("s_porumb",(.035,.065,.018),(.07,.115,.03),.42); mat_sol("s_iarba",(.040,.066,.018),(.085,.112,.034)); mat_sol("s_arat",(.10,.062,.036),(.17,.11,.065),.6); mat_sol("s_lucerna",(.05,.11,.03),(.09,.17,.05),.3); mat_sol("s_drum",(.22,.16,.10),(.33,.25,.17))
@@ -123,10 +133,11 @@ def main():
         por=lambda x,y:-170<x<620 and ((-60<y<0) if PL=="m_an2_jos" else (-60<y<60)); lume(lambda x,y:("s_porumb" if (x//130)%2 else "s_grau") if abs(y)<90 and -400<x<900 else None); cer(15,96 if PL=="m_an2_jos" else 78,.14,4.4,(1,.78,.55))
         if PL=="m_an2_jos":
             for i in range(-1,4): camp(i*130,i*130+129,-36,36,"porumb" if i%2 else "grau",gol=lambda x,y:abs(y+24)<3)
-            liniar(T,-160,800,60,8); liniar(T+TP,-160,900,130,10); [stalp(-80+i*48,-24,rz=0) for i in range(14)]
-            for i in range(13):
+            liniar(T,-160,800,60,8); liniar(T+TP,-160,900,130,10); FIR=not NUME.startswith(("m_an2_peste","m_an2_stropit","m_an2_cerc")); [stalp(-80+i*48,-24,rz=0) for i in range(14) if FIR]
+            for i in range(13 if FIR else 0):
                 for yy in(-1,0,1): fir((-80+i*48,-24+yy,8.25),(-32+i*48,-24+yy,8.25),.7,.012,10)
-        else: camp(-6,150,-21,21,"porumb",gol=lambda x,y:x<1 and abs(y)<4); liniar(T,120,130,0,3); [pune(R.choice(T),190+R.uniform(-9,9),y,0,R.uniform(0,6),R.uniform(.8,1.2)) for y in range(-160,160,8)]; [pune(R.choice(T),R.uniform(-40,180),s*R.uniform(40,60),0,R.uniform(0,6),R.uniform(.8,1.3)) for s in(-1,1) for _ in range(22)]
+        if NUME.startswith("m_an2_stropit"): X["strop"]=[ceata_strop(f"st{i}",(11,2.6,2.2)) for i in range(2)]
+        if PL=="m_an2_razant": camp(-6,150,-21,21,"porumb",gol=lambda x,y:x<1 and abs(y)<4); liniar(T,120,130,0,3); [pune(R.choice(T),190+R.uniform(-9,9),y,0,R.uniform(0,6),R.uniform(.8,1.2)) for y in range(-160,160,8)]; [pune(R.choice(T),R.uniform(-40,180),s*R.uniform(40,60),0,R.uniform(0,6),R.uniform(.8,1.3)) for s in(-1,1) for _ in range(22)]
     elif PL=="m_an2_cabluri":
         lume(lambda x,y:"s_porumb" if abs(y)<90 and -400<x<900 else None); cer(38,-60,.15,4.2,(1,.90,.76),nori=(.44,.70)); camp(-20,330,-30,30,"porumb"); liniar(T,-100,800,-75,8); liniar(T+TP,-100,800,82,9)
         ys=(-150,-66,17,100)
@@ -151,11 +162,12 @@ def main():
     r=sc.render; r.engine="CYCLES"; y=sc.cycles; y.device="CPU"; y.samples=int(os.environ.get("SB_SAMPLES","44")); y.use_adaptive_sampling=True; y.adaptive_threshold=.03; y.use_denoising=True; y.denoiser="OPENIMAGEDENOISE"; y.max_bounces=5; y.transparent_max_bounces=10; y.volume_bounces=1; y.sample_clamp_indirect=4; r.use_persistent_data=True; r.resolution_x,r.resolution_y=W,H; r.fps=30; r.image_settings.file_format="JPEG"; r.image_settings.quality=95; sc.view_settings.view_transform="AgX"; sc.view_settings.look="AgX - Medium High Contrast"; sc.view_settings.exposure=.25; MB=PL not in("m_an2_constr","m_an2_porn"); r.use_motion_blur=MB; r.motion_blur_shutter=.35
     def rpm(t):
         """viteza elicei (rot/s) și unghiul, pentru pornirea ratată de două ori"""
-        if PL!="m_an2_porn": return 28.,28.*t
+        if PL!="m_an2_porn" or NUME.startswith("m_an2_merge"): return 28.,28.*t
         g=lambda t:(5.5*ss((t-.35)/.8)*(1-ss((t-1.75)/1.0)) if t<3.1 else 7.*ss((t-3.25)/.8)*(1-ss((t-4.85)/1.1))); return g(t),sum(g(i*t/200)*t/200 for i in range(200))
     def stare(t):
+        if NUME.startswith("m_an2_asambl"): t*=1.9
         t+=OFF; stare0(t)
-        if SUS: root.location.z+=SUS; root.rotation_euler.x+=math.radians(RUL)
+        if SUS: root.location.z+=(SUS(t) if callable(SUS) else SUS); root.rotation_euler.x+=math.radians(RUL)
     def stare0(t):
         n,u=rpm(t); EL.rotation_euler=(u*2*math.pi,0,0); DK.hide_render=n<7.5; [setattr(o,"hide_render",n>=9 and not o.name.startswith("con")) for o in EL.children]
         bob=.12*math.sin(t*1.9)+.05*math.sin(t*4.7); rol=math.radians(1.3*math.sin(t*1.3)); 
@@ -178,6 +190,7 @@ def main():
             for i,(o,m) in enumerate(X["fum"]):
                 t0=(.55,1.05,1.75,3.6,4.9)[i]; q=t-t0; o.hide_render=q<=0; q=max(.001,q); g=.18+.75*q**.7; o.location=(.35-1.5*q-.2*q*q,-1.15-.35*q,H0-1.0+.38*q); o.scale=(g*1.5,g,g*.9); m.node_tree.nodes["K"].inputs[1].default_value=3.2*math.exp(-q*1.15)*ss(q/.15); m.node_tree.nodes["N"].inputs["W"].default_value=t*.6+i*7
         if PL=="m_an2_decolare": o,m=X["fum"][0]; o.location=(root.location.x-9,0,1.0); m.node_tree.nodes["K"].inputs[1].default_value=.28*(1-ss((t-3.3)/1.2)); m.node_tree.nodes["N"].inputs["W"].default_value=t*1.4
+        for i,(o,m) in enumerate(X.get("strop",[])): o.location=(root.location.x-11.6,-3.4+6.8*i,root.location.z-1.9+SUS); m.node_tree.nodes["K"].inputs[1].default_value=4.5; m.node_tree.nodes["N"].inputs["W"].default_value=t*3+i*5
         if PL=="m_an2_porumb":
             for i,(o,m) in enumerate(X["ap"]): o.location=(root.location.x-3.2,root.location.y+(-1.8 if i else 1.8),.5); m.node_tree.nodes["K"].inputs[1].default_value=.7*ss((t-1.1)/.2)*(1-ss((t-4.4)/.9)); m.node_tree.nodes["N"].inputs["W"].default_value=t*2+i*5
     def cam(t):
