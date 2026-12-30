@@ -10,3 +10,5 @@ Filmul e gata: Release `ep005-render-3` (render-2 plus elicopterul care nu se ma
 **30 dec, 19:10:** 4K nou, Release `ep005-4k-3` (8:05, 168 de planuri, nimic repetat), cu cele 7 observații ale proprietarului rezolvate (ADR 010). Verificat: fără cadre negre sau înghețate, −14 LUFS. Acesta se urcă.
 
 **30 dec, 21:56:** Release `ep005-4k-3` = versiunea finală: avionul nu mai trepidează (7 scene randate din nou, ADR 011), măsurat 0,2 px pe cadru la început, −14 LUFS, 8:05. Montajul și sunetul neschimbate.
+
+**30 dec, 23:55:** Release `ep005-4k-4` = versiunea finală: „deal” (4:21) se pronunța „dial”, replica e5g06 refăcută cu aceeași durată; imaginea identică (workflow `sunet.yml`). Acesta se urcă.
