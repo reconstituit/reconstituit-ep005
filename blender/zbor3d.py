@@ -171,15 +171,15 @@ def main():
     def stare0(t):
         n,u=rpm(t); EL.rotation_euler=(u*2*math.pi,0,0); DK.hide_render=n<7.5; [setattr(o,"hide_render",n>=9 and not o.name.startswith("con")) for o in EL.children]
         bob=.12*math.sin(t*1.9)+.05*math.sin(t*4.7); rol=math.radians(1.3*math.sin(t*1.3)); 
-        if PL=="m_an2_porn": tr=.012*n/6*math.sin(t*46); root.location=(0,0,H0-.0+tr); root.rotation_euler=(tr*.3,-A.PANTA,0); 
+        if PL=="m_an2_porn": root.location=(0,0,H0); root.rotation_euler=(0,-A.PANTA,0); 
         elif PL=="m_an2_decolare":
-            s=19*t+1.1*t*t; up=ss((t-3.5)/3.2); k=ss((t-.4)/1.8); root.location=(s,0,H0+.03*math.sin(t*17)*(1-ss((t-3.5)/.3))+4.2*up*up); root.rotation_euler=(rol*.5*up,-A.PANTA*(1-k)-math.radians(5)*up,0); [setattr(w,"rotation_euler",(w.rotation_euler[0],(s if t<3.6 else 90+30*(t-3.6))/.4,0)) for w in RO]
+            s=19*t+1.1*t*t; up=ss((t-3.5)/3.2); k=ss((t-.4)/1.8); root.location=(s,0,H0+4.2*up*up); root.rotation_euler=(rol*.5*up,-A.PANTA*(1-k)-math.radians(5)*up,0); [setattr(w,"rotation_euler",(w.rotation_euler[0],(s if t<3.6 else 90+30*(t-3.6))/.4,0)) for w in RO]
         elif PL=="m_an2_jos": root.location=(W0*t-20,0,5.6+H0+bob); root.rotation_euler=(rol,math.radians(1.2+.5*math.sin(t*1.7)),0)
         elif PL=="m_an2_razant": root.location=(178-W0*t,0,3.6+H0+bob*.6+1.2*ss((t-3.)/1.2)); root.rotation_euler=(rol*.7,math.radians(1),math.pi)
         elif PL=="m_an2_cabluri": root.location=(W0*t-10,.0,4.4+H0+bob-1.1*math.exp(-((W0*t-10-165)/45)**2)); root.rotation_euler=(rol,math.radians(1+2.2*math.sin((t-3.3)*1.4)),0)
         elif PL=="m_an2_sus": root.location=(W0*t-40,0,8+H0+bob); root.rotation_euler=(rol,math.radians(1),0)
         elif PL=="m_an2_porumb":
-            v0=30.; tt=t; s=-62+v0*tt-2.55*tt*tt if tt<5.7 else -62+v0*5.7-2.55*5.7**2; v=max(0,v0-5.1*tt); h=max(0,2.0*(1-ss(tt/1.15))); no=ss((t-4.3)/.9)-ss((t-5.4)/1.1); yaw=math.radians(9*ss((t-1.6)/2.6)+7*ss((t-3.6)/1.6)); root.location=(s,-1.2*ss((t-1.6)/3),H0+h+.05*math.sin(t*15)*min(1,v/14)-.18*ss((t-3.9)/.7)); root.rotation_euler=(math.radians(3.5*math.sin(t*2.1))*min(1,v/12),math.radians(1.5)+math.radians(15)*no-A.PANTA*ss((t-5.4)/1.1),yaw)
+            v0=30.; tt=t; s=-62+v0*tt-2.55*tt*tt if tt<5.7 else -62+v0*5.7-2.55*5.7**2; v=max(0,v0-5.1*tt); h=max(0,2.0*(1-ss(tt/1.15))); no=ss((t-4.3)/.9)-ss((t-5.4)/1.1); yaw=math.radians(9*ss((t-1.6)/2.6)+7*ss((t-3.6)/1.6)); root.location=(s,-1.2*ss((t-1.6)/3),H0+h+.012*math.sin(t*5)*min(1,v/14)-.18*ss((t-3.9)/.7)); root.rotation_euler=(math.radians(3.5*math.sin(t*2.1))*min(1,v/12),math.radians(1.5)+math.radians(15)*no-A.PANTA*ss((t-5.4)/1.1),yaw)
             for o in X["lan"]:
                 dx=s+1.2-o.location.x; dy=o.location.y-root.location.y; k=ss((dx+1.5)/3.0)*(1 if abs(dy)<2.2 else (.0 if abs(dy)>7.6 else .42)); o.rotation_euler=(0,math.radians(80)*k,0) if k>.01 else (0,0,o.get("rz",0)); 
         elif PL=="m_an2_constr":
