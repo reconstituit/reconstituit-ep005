@@ -84,8 +84,8 @@ i06 | i06_scaune; g:douazeci@în#2
 i07 | i07_poze; r5_perchezitie@le#2; g:poze121@121
 i08 | i08_plic; r5_scrie@scria; r5_arhiva@arhiva
 i09 | i09_scaun; r5_sotie@soția
-j01 | j01_australia; g:australia@în#2
-j02 | j02_lan; r5_australia@tot#2
+j01 | j01_australia; g:australia@toți
+j02 | j02_lan
 j03 | j03_iarba; r5_fum+3.0; g:ani33@avea
 j04 | r5_casca; r5_lupa@noi
 j05 | r5_umbra_aus; g:australia2@până
@@ -100,7 +100,7 @@ T=re.sub(r"(?m)^([a-j]\d\d) \|",r"e5\1 |",T)
 S,ORDINE=dsl.citeste(T); ORDINE=[k for k in ORDINE if k not in("T","Z")]
 S["T"][0][3]["title"]=("CINCI SCAUNE","douăzeci de oameni")
 TITLU_DUPA="e5a08"; P="e5"; CAPITOLE=[P+x for x in("b01","c01","d01","e01","f01","g01","h01","i01","j01")]; GAP=.45; LEAD=1.0
-PAUSE={P+k:v for k,v in dict(a02=.95,c02=1.05,a03=.7,a04=1.0,a05=1.0,a06=.8,a07=.8,a08=1.0,b03=.7,b07=.8,b09=.6,b10=1.6,c03=.8,c06=1.4,c07=1.6,d02=.7,d05=1.0,d07=.8,d08=1.6,e01=.9,e03=1.0,e05=2.0,f03=.8,f04=1.0,f07=1.0,f08=1.4,g04=1.4,g08=1.2,g09=1.8,h05=.9,h06=1.0,h09=1.6,h10=1.6,h11=.8,h12=1.2,h13=1.8,h15=1.4,h16=.6,h17=1.8,h18=1.1,h19=2.2,i05=.8,i07=.8,i08=1.0,i09=1.8,j02=1.0,j04=1.0,j05=1.2,j07=1.6,j08=1.3,j09=1.8).items()}
+PAUSE={P+k:v for k,v in dict(a02=.95,c02=1.05,a03=.7,a04=1.0,a05=1.0,a06=.8,a07=.8,a08=1.0,b03=.7,b07=.8,b09=.6,b10=1.6,c03=.8,c06=1.4,c07=1.6,d02=.7,d05=1.0,d07=.8,d08=1.6,e01=.9,e03=1.0,e05=2.0,f03=.8,f04=1.0,f07=1.0,f08=1.4,g04=1.4,g08=1.2,g09=1.8,h05=.9,h06=1.0,h09=1.6,h10=1.6,h11=.8,h12=1.2,h13=1.8,h15=1.4,h16=.6,h17=1.8,h18=1.1,h19=2.2,i05=.8,i07=.8,i08=1.0,i09=1.8,j02=.6,j04=1.0,j05=1.2,j07=1.6,j08=1.3,j09=1.8).items()}
 DIALOG={"e5h12","e5h17"}
 def lab(k,kind,id_): return {} if k in("T","Z") or kind=="g" else {"lab":"DIALOG DUPĂ MĂRTURII" if k in DIALOG else "RECONSTITUIRE"}
 def D(k,i,**o): S[P+k][i][3].update(o)
