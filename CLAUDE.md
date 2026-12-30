@@ -14,3 +14,5 @@ Filmul e gata: Release `ep005-render-3` (render-2 plus elicopterul care nu se ma
 **30 dec, 23:55:** Release `ep005-4k-4` = versiunea finală: „deal” (4:21) se pronunța „dial”, replica e5g06 refăcută cu aceeași durată; imaginea identică (workflow `sunet.yml`). Acesta se urcă.
 
 **31 dec, 00:42 (proprietarul):** miniatura aleasă: „CÂȚI?!”, fermierul cu mâna spre avion, vizibilă (`thumbnails/ep005_8_cati.jpg`, `make_cati.py`). Titlul: „Cum au fugit din România cu un avion de stropit” (propus împreună cu miniatura, cu „20” scos din titlu).
+
+**Urcat unlisted (31 dec, 01:05):** `8LiDsjPK-Wc` (https://youtu.be/8LiDsjPK-Wc), `ep005-4k-4`.
