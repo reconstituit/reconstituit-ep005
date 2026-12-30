@@ -92,8 +92,8 @@ j05 | d08_dosar~left*4.6; g:australia2@până
 j06 | j06_imping; j06_imping@l~in*2.6
 j07 | j07_gol
 j08 | j08_vama; j08_vama@azi~in*2.8
-j09 | j07_gol~in*2.6; m_an2_razant@și*2.6
-T | m_an2_razant*3.0
+j09 | j07_gol~in*2.6; m_an2_razant@și*1.3
+T | m_an2_razant*0.6
 Z | g:end2
 """
 T=re.sub(r"(?m)^([a-j]\d\d) \|",r"e5\1 |",T)
