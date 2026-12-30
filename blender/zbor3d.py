@@ -195,7 +195,8 @@ def main():
             for i,(o,m) in enumerate(X["ap"]): o.location=(root.location.x-3.2,root.location.y+(-1.8 if i else 1.8),.5); m.node_tree.nodes["K"].inputs[1].default_value=.7*ss((t-1.1)/.2)*(1-ss((t-4.4)/.9)); m.node_tree.nodes["N"].inputs["W"].default_value=t*2+i*5
     def cam(t):
         x,yy,z=root.location; u=ss(t/6)
-        if NC: return NC(t,x,yy,z)
+        if NC:
+            p_,q_,l_=NC(t,x,yy,z); return (p_,(q_[0],q_[1],q_[2]-(.9 if PL!="m_an2_constr" else .5)),l_*.66) if VERT else (p_,q_,l_)
         if PL=="m_an2_porn": return ((mix((8.6,-5.6,.75),(7.6,-6.3,.95),u),(.6,-.5,2.6),30) if not VERT else (mix((8.8,-4.6,.7),(8.0,-5.2,.9),u),(.9,-.3,3.0),25))
         if PL=="m_an2_decolare": return ((x+mix((9,),(3,),u)[0],-10.5,1.05),(x-.6,0,2.3+(z-H0)*.75),30) if not VERT else ((x+10-4*u,-8.6,.95),(x-.5,0,2.9+(z-H0)*.8),25)
         if PL=="m_an2_jos": return ((x+mix((13,),(2,),u)[0],mix((-15,),(-18,),u)[0],mix((4.8,),(6.6,),u)[0]),(x-1.4,0,z-.1),29) if not VERT else ((x+15-6*u,-9.5-3*u,4.6+1.2*u),(x-1,0,z+.4),25)
