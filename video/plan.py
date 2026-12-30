@@ -33,7 +33,7 @@ d04 | r5_ofiter; d05_furca@îi~left
 d05 | r5_lampa
 d06 | d06_faruri
 d07 | r5_fire; r5_usa_birou@care
-d08 | d08_dosar; r5_birou_gol@când; m_an2_decolare+4.4*2.0
+d08 | d08_dosar; r5_birou_gol@când; m_an2_razant+4.4*3.0
 e01 | r5_ceas655; g:ora655@a
 e02 | g:sectiune; e02_interior@copiii
 e03 | g:paisprezece
@@ -91,7 +91,7 @@ j04 | r5_casca; r5_lupa@noi
 j05 | r5_umbra_aus; g:australia2@până
 j06 | j06_imping; r5_umeri@l
 j07 | j07_gol
-j08 | j08_vama; r5_buletin@din
+j08 | j08_vama; r5_buletin@drumul
 j09 | r5_scaune; m_an2_final@și
 T | m_an2_titlu
 Z | g:end2
@@ -111,5 +111,6 @@ A=lambda k:P+k
 MUZICA=[("heist",A("a01"),-.2,"T",4.4,.05,3.,1),("memory_piano",A("c05"),0,A("c07"),2.6,2.,3.,-1),("vault_run",A("d01"),-.2,A("d08"),3.6,1.5,2.5,0),("heist",A("e01"),-.2,A("e05"),3.0,.5,2.5,1),("vault_run",A("f01"),-.2,A("f04"),2.0,1.,2.5,0),("vault_run",A("h04"),-.2,A("h09"),2.6,1.,.6,1),("memory_piano",A("h13"),0,A("h17"),2.4,1.5,3.,0),("memory_piano",A("i07"),-.2,A("i09"),3.,2.,3.,-1),("memory_piano",A("j06"),0,"END",0,2.5,4.5,0)]
 LOVITURI=[((A("a07"),.1),.28),(("T",.45),.34),((A("d05"),.1),.26),((A("h09"),2.6),.30),((A("h19"),.9),.34),((A("j03"),2.6),.26)]
 AMBIANTE=[("vant","e5a06",0,3.,-32)]
+AMB_MAX={"m_an2_porn":2.2}
 AMB_ID={"m_an2":("motor",-30)}
 EFECTE=[("cell_door","a07_receptor",.1,-32),("phone_line","d02_umbra",0,-33),("tick","d05_furca",.2,-31),("steps_leaves","a02_urca",0,-31),("money","c04_furtun",0,-40),("rain_soft","g03_ploaie",0,-26),("paper","d08_dosar",.2,-31),("breach","i01_stampila",.5,-28),("paper","i02_mapa",.1,-32),("court_room","i04_tribunal",0,-34),("cabinet","i07_poze",.1,-32),("paper","i08_plic",.2,-33),("night_crickets","c05_becuri",0,-33),("night_crickets","h18_cabina",0,-33),("summer_field","h02_dealuri",0,-33),("summer_field","h14_coboara",0,-32),("crow","j03_iarba",.8,-36),("car_leave","j08_vama",0,-34),("steel_door","c07_cheie",.2,-33),("wind_forest","j07_gol",0,-34),("raid_shouts","j06_imping",0,-36),("train_brake","m_an2_porumb",0,-60)]

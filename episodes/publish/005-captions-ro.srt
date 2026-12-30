@@ -15,593 +15,594 @@ Un câmp de lângă Arad.
 Urcă 20 de oameni.
 
 5
-00:00:10,040 --> 00:00:12,240
+00:00:10,540 --> 00:00:12,740
 Zece sunt copii și adolescenți.
 
 6
-00:00:12,260 --> 00:00:14,330
+00:00:12,760 --> 00:00:14,830
 Cel mai mic n-are doi ani.
 
 7
-00:00:14,780 --> 00:00:17,970
+00:00:15,280 --> 00:00:18,470
 Motorul pornește. Și se oprește.
 
 8
-00:00:18,720 --> 00:00:21,070
+00:00:19,220 --> 00:00:21,570
 Încă o dată. Se oprește iar.
 
 9
-00:00:21,820 --> 00:00:24,320
+00:00:22,320 --> 00:00:24,820
 În spatele lor, mașinile rămase în câmp.
 
 10
-00:00:24,340 --> 00:00:26,470
+00:00:24,840 --> 00:00:26,970
 Drum înapoi nu mai e.
 
 11
-00:00:27,020 --> 00:00:31,170
+00:00:27,520 --> 00:00:31,670
 Cu cinci ore mai devreme, cineva
 sunase la miliție. Știa tot.
 
 12
-00:00:31,720 --> 00:00:36,430
+00:00:32,220 --> 00:00:36,930
 Asta e povestea unui zbor care n-avea
 voie să se ridice mai sus de un copac.
 
 13
-00:00:41,780 --> 00:00:46,000
+00:00:42,280 --> 00:00:46,500
 Pilotul e Aurel Popescu. 27 de ani.
 
 14
-00:00:46,020 --> 00:00:48,210
+00:00:46,520 --> 00:00:48,710
 Meseria lui: stropește culturile.
 
 15
-00:00:48,410 --> 00:00:53,570
+00:00:48,910 --> 00:00:54,070
 Avionul e un Antonov doi. Greoi,
 sovietic, cu două rânduri de aripi.
 
 16
-00:00:53,590 --> 00:00:57,840
+00:00:54,090 --> 00:00:58,340
 Dar zboară încet, jos, și
 aterizează aproape oriunde.
 
 17
-00:00:58,040 --> 00:01:00,960
+00:00:58,540 --> 00:01:01,460
 18 metri de la un vârf
 de aripă la celălalt.
 
 18
-00:01:00,980 --> 00:01:04,380
+00:01:01,480 --> 00:01:04,880
 Un singur motor, de 1.000 de cai.
 
 19
-00:01:04,400 --> 00:01:07,270
+00:01:04,900 --> 00:01:07,770
 Austriecii aveau să-i spună
 „bombardierul de sfeclă”.
 
 20
-00:01:07,720 --> 00:01:13,090
+00:01:08,220 --> 00:01:13,590
 Soția lui, Maria, are frați. Iar
 frații ei vor să plece din țară.
 
 21
-00:01:13,290 --> 00:01:16,730
+00:01:13,790 --> 00:01:17,230
 În România lui Ceaușescu,
 granița se trece cu aprobare.
 
 22
-00:01:16,750 --> 00:01:18,980
+00:01:17,250 --> 00:01:19,480
 Sau nu se trece.
 
 23
-00:01:19,180 --> 00:01:23,950
+00:01:19,680 --> 00:01:24,450
 La început, Aurel spune nu. Dacă
 se află, își pierde slujba.
 
 24
-00:01:24,150 --> 00:01:29,300
+00:01:24,650 --> 00:01:29,800
 Apoi spune da. Cu o singură
 înțelegere: pleacă toți cei care vor.
 
 25
-00:01:29,850 --> 00:01:32,990
+00:01:30,350 --> 00:01:33,490
 Mai rămâne drumul. 400 de kilometri.
 
 26
-00:01:33,010 --> 00:01:36,000
+00:01:33,510 --> 00:01:36,500
 Peste toată Ungaria, care
 e tot țară comunistă.
 
 27
-00:01:36,200 --> 00:01:39,440
+00:01:36,700 --> 00:01:39,940
 În februarie, planul e
 gata. Îl știu șase familii.
 
 28
-00:01:39,460 --> 00:01:42,670
+00:01:39,960 --> 00:01:43,170
 Timp de cinci luni, nimeni
 nu scoate un cuvânt.
 
 29
-00:01:43,020 --> 00:01:44,370
+00:01:43,520 --> 00:01:44,870
 Aproape nimeni.
 
 30
-00:01:45,720 --> 00:01:48,610
+00:01:46,220 --> 00:01:49,110
 Problema nu e curajul. E benzina.
 
 31
-00:01:48,810 --> 00:01:50,910
+00:01:49,310 --> 00:01:51,410
 Primește cam 500 de litri pe zi.
 
 32
-00:01:50,930 --> 00:01:53,940
+00:01:51,430 --> 00:01:54,440
 Până în Austria îi trebuie peste 650.
 
 33
-00:01:54,140 --> 00:01:57,910
+00:01:55,240 --> 00:01:59,010
 Nu poate cere mai mult.
 Cineva ar întreba pentru ce.
 
 34
-00:01:58,460 --> 00:02:02,420
+00:01:59,560 --> 00:02:03,520
 Pe 2 iulie, are noroc. Îl trimit
 să lucreze mai departe de bază.
 
 35
-00:02:02,440 --> 00:02:05,930
+00:02:03,540 --> 00:02:07,030
 Și, pentru asta, primește
 mai multă benzină.
 
 36
-00:02:06,130 --> 00:02:08,170
+00:02:07,230 --> 00:02:09,270
 În seara aceea umple rezervoarele.
 
 37
-00:02:08,190 --> 00:02:10,600
+00:02:09,290 --> 00:02:11,700
 Și dă de veste: mâine.
 
 38
-00:02:10,800 --> 00:02:13,080
+00:02:11,900 --> 00:02:14,180
 Fiecare are voie o singură geantă.
 
 39
-00:02:13,100 --> 00:02:15,070
+00:02:14,200 --> 00:02:16,170
 Tu ce ai pune în ea?
 
 40
-00:02:16,220 --> 00:02:18,570
+00:02:17,320 --> 00:02:19,670
 O viață întreagă rămâne în dulapuri.
 
 41
-00:02:19,920 --> 00:02:24,150
+00:02:21,020 --> 00:02:25,250
 E două noaptea. La Reșița,
 un vecin ridică telefonul.
 
 42
-00:02:24,350 --> 00:02:27,960
+00:02:25,450 --> 00:02:29,060
 Spune miliției că familia de
 alături pregătește o fugă.
 
 43
-00:02:28,410 --> 00:02:30,110
+00:02:29,510 --> 00:02:31,210
 Îl trimit la ofițerul de serviciu.
 
 44
-00:02:30,130 --> 00:02:32,740
+00:02:31,230 --> 00:02:33,840
 Pe la trei, repetă totul acolo.
 
 45
-00:02:32,940 --> 00:02:37,110
+00:02:34,040 --> 00:02:38,210
 Ofițerul sună la Securitate. I
 se răspunde că se iau măsuri.
 
 46
-00:02:37,310 --> 00:02:38,720
+00:02:38,410 --> 00:02:39,820
 Nu se ia niciuna.
 
 47
-00:02:39,470 --> 00:02:42,999
+00:02:40,570 --> 00:02:44,100
 Pe câmpul de lângă Arad, nimeni
 nu știe de telefonul ăsta.
 
 48
-00:02:43,200 --> 00:02:48,570
+00:02:44,300 --> 00:02:49,670
 Între ei și închisoare e doar un ofițer care
 n-a ridicat încă receptorul a doua oară.
 
 49
-00:02:49,120 --> 00:02:51,040
+00:02:50,220 --> 00:02:52,140
 O spune chiar dosarul Securității.
 
 50
-00:02:51,060 --> 00:02:54,830
+00:02:52,160 --> 00:02:55,930
 Când a venit șeful la birou,
 avionul era deja plecat.
 
 51
-00:02:56,180 --> 00:03:00,340
+00:02:57,280 --> 00:03:01,440
 6:55. Motorul s-a înecat de trei ori.
 
 52
-00:03:00,360 --> 00:03:02,070
+00:03:01,460 --> 00:03:03,170
 A patra oară, prinde.
 
 53
-00:03:02,720 --> 00:03:06,260
+00:03:03,820 --> 00:03:07,360
 Cinci stau pe scaune. Ceilalți,
 pe podea și pe bagaje.
 
 54
-00:03:06,280 --> 00:03:08,410
+00:03:07,380 --> 00:03:09,510
 Copiii mici, în brațe.
 
 55
-00:03:08,610 --> 00:03:10,620
+00:03:09,710 --> 00:03:11,720
 Avionul era făcut pentru 14.
 
 56
-00:03:11,370 --> 00:03:15,620
+00:03:12,470 --> 00:03:16,720
 Dacă nu se ridică de la prima
 încercare, a doua nu mai există.
 
 57
-00:03:15,820 --> 00:03:17,390
+00:03:16,920 --> 00:03:18,490
 Roțile se desprind.
 
 58
-00:03:19,140 --> 00:03:24,910
+00:03:20,240 --> 00:03:26,010
 Radarul vede ce zboară sus. Așa
 că Aurel zboară jos. Foarte jos.
 
 59
-00:03:25,110 --> 00:03:29,260
+00:03:26,210 --> 00:03:30,360
 Cinci metri. Zece. Cât
 un bloc cu trei etaje.
 
 60
-00:03:29,460 --> 00:03:32,890
+00:03:30,560 --> 00:03:33,990
 La înălțimea asta, un stâlp
 poate să te oprească.
 
 61
-00:03:33,440 --> 00:03:36,390
+00:03:34,540 --> 00:03:37,490
 Granița rămâne în urmă. Nimeni nu trage.
 
 62
-00:03:37,140 --> 00:03:39,460
+00:03:38,240 --> 00:03:40,560
 Dar grănicerii unguri l-au văzut.
 
 63
-00:03:39,480 --> 00:03:41,850
+00:03:40,580 --> 00:03:42,950
 Notează direcția: Budapesta.
 
 64
-00:03:42,050 --> 00:03:46,510
+00:03:43,150 --> 00:03:47,610
 Și totuși, jos, pe câmp, oamenii
 ridică mâna și îl salută.
 
 65
-00:03:46,530 --> 00:03:48,880
+00:03:47,630 --> 00:03:49,980
 Avioane la fel stropesc și la ei.
 
 66
-00:03:49,080 --> 00:03:51,550
+00:03:50,180 --> 00:03:52,650
 Din avion, copiii le răspund.
 
 67
-00:03:52,300 --> 00:03:55,040
+00:03:53,400 --> 00:03:56,140
 Ăsta era tot planul lui. Să nu se ascundă.
 
 68
-00:03:55,060 --> 00:03:56,590
+00:03:56,160 --> 00:03:57,690
 Să pară la muncă.
 
 69
-00:03:57,740 --> 00:04:00,880
+00:03:58,840 --> 00:04:01,980
 Înăuntru miroase a chimicale.
 
 70
-00:04:00,900 --> 00:04:02,050
+00:04:01,999 --> 00:04:03,150
 Copiilor li se face rău.
 
 71
-00:04:02,250 --> 00:04:06,820
+00:04:03,350 --> 00:04:07,920
 Cei mari se uită pe geam, la pământul
 care fuge la câțiva metri sub ei.
 
 72
-00:04:07,020 --> 00:04:11,970
+00:04:08,120 --> 00:04:13,070
 Începe o ploaie măruntă. Dacă se
 întețește, pilotul nu mai vede stâlpii.
 
 73
-00:04:12,170 --> 00:04:13,240
+00:04:13,270 --> 00:04:14,340
 Se oprește.
 
 74
-00:04:14,390 --> 00:04:17,010
+00:04:15,490 --> 00:04:18,110
 Harta lui Aurel ajunge
 doar până la Balaton.
 
 75
-00:04:17,030 --> 00:04:19,560
+00:04:18,130 --> 00:04:20,660
 De acolo, se descurcă singuri.
 
 76
-00:04:19,760 --> 00:04:23,040
+00:04:20,860 --> 00:04:24,140
 Un deal nu se poate
 ocoli. Trebuie să urce.
 
 77
-00:04:23,060 --> 00:04:26,610
+00:04:24,160 --> 00:04:27,710
 Pentru câteva clipe,
 radarul îl poate vedea.
 
 78
-00:04:26,810 --> 00:04:29,700
+00:04:27,910 --> 00:04:30,800
 Apoi, lângă lac, apare un elicopter.
 
 79
-00:04:29,900 --> 00:04:32,090
+00:04:30,999 --> 00:04:33,190
 Se apropie. Tot mai mult.
 
 80
-00:04:33,040 --> 00:04:36,230
+00:04:34,140 --> 00:04:37,330
 Și se întoarce din drum.
 Era unul de salvare.
 
 81
-00:04:37,780 --> 00:04:41,690
+00:04:38,880 --> 00:04:42,790
 Trec și a doua graniță. Acum
 trebuie doar să coboare.
 
 82
-00:04:41,890 --> 00:04:45,820
+00:04:42,990 --> 00:04:46,920
 Nu au unde. Se învârt aproape
 o oră deasupra Austriei.
 
 83
-00:04:46,020 --> 00:04:49,920
+00:04:47,120 --> 00:04:51,020
 Maria avea să povestească planul:
 să coboare pe un câmp retras,
 
 84
-00:04:49,940 --> 00:04:53,590
+00:04:51,040 --> 00:04:54,690
 să mănânce ceva și abia
 apoi să ceară azil.
 
 85
-00:04:53,790 --> 00:04:58,360
+00:04:54,890 --> 00:04:59,460
 Numai că, după atâtea ture peste
 sat, îi văzuse toată lumea.
 
 86
-00:04:58,560 --> 00:05:00,970
+00:04:59,660 --> 00:05:02,070
 Acul benzinei se lasă spre zero.
 
 87
-00:05:01,620 --> 00:05:06,710
+00:05:02,720 --> 00:05:07,810
 Trece încoace și încolo. O dată, chiar
 pe sub cablurile de înaltă tensiune.
 
 88
-00:05:07,460 --> 00:05:12,290
+00:05:08,560 --> 00:05:13,390
 Primarul satului avea să spună că
 ultimele minute au fost cele mai rele.
 
 89
-00:05:12,490 --> 00:05:16,580
+00:05:13,590 --> 00:05:17,680
 Vede o fâșie de iarbă, între
 lanuri de porumb. E udă.
 
 90
-00:05:16,780 --> 00:05:22,250
+00:05:17,880 --> 00:05:23,350
 Roțile ating. Avionul alunecă, intră
 în porumb și aproape se răstoarnă.
 
 91
-00:05:23,600 --> 00:05:25,450
+00:05:24,700 --> 00:05:26,550
 Apoi, liniște.
 
 92
-00:05:26,800 --> 00:05:31,090
+00:05:27,900 --> 00:05:32,190
 Țăranii aleargă spre avion.
 Dinăuntru, un bărbat întreabă:
 
 93
-00:05:31,640 --> 00:05:33,110
+00:05:32,740 --> 00:05:34,210
 – Suntem în Austria?
 
 94
-00:05:34,060 --> 00:05:34,930
+00:05:35,160 --> 00:05:36,030
 Erau.
 
 95
-00:05:36,480 --> 00:05:38,640
+00:05:37,580 --> 00:05:39,740
 20 de oameni coboară în porumb.
 
 96
-00:05:38,660 --> 00:05:40,630
+00:05:39,760 --> 00:05:41,730
 Istoviți, dar bine.
 
 97
-00:05:40,830 --> 00:05:44,830
+00:05:41,930 --> 00:05:45,930
 Fermierul a povestit că au scos
 o sticlă și au sărbătorit.
 
 98
-00:05:44,850 --> 00:05:47,020
+00:05:45,950 --> 00:05:48,120
 Satul le-a dat copiilor
 de mâncare, la han.
 
 99
-00:05:48,170 --> 00:05:51,470
+00:05:49,270 --> 00:05:52,570
 Mai târziu, Aurel e
 întrebat de ce a plecat.
 
 100
-00:05:51,490 --> 00:05:53,020
+00:05:52,590 --> 00:05:54,120
 Răspunde cu un cuvânt.
 
 101
-00:05:53,370 --> 00:05:54,740
+00:05:54,470 --> 00:05:55,840
 – Libertate.
 
 102
-00:05:56,290 --> 00:05:58,650
+00:05:57,390 --> 00:05:59,750
 Una dintre familii dă
 un telefon în România.
 
 103
-00:05:58,670 --> 00:06:03,240
+00:05:59,770 --> 00:06:04,340
 Unor vecini, prieteni buni. Să
 le spună că au ajuns cu bine.
 
 104
-00:06:04,090 --> 00:06:06,900
+00:06:05,190 --> 00:06:07,999
 Erau chiar vecinii care
 sunaseră la miliție.
 
 105
-00:06:08,850 --> 00:06:11,490
+00:06:09,950 --> 00:06:12,590
 La București, povestea
 lor primește alt nume.
 
 106
-00:06:11,510 --> 00:06:13,580
+00:06:12,610 --> 00:06:14,680
 Acțiunea „Piratul”.
 
 107
-00:06:13,780 --> 00:06:17,950
+00:06:14,880 --> 00:06:19,050
 Securitatea îi vrea înapoi.
 Ambasadorul cere extrădarea.
 
 108
-00:06:18,150 --> 00:06:21,110
+00:06:19,250 --> 00:06:22,210
 În presa din Vest se scrie
 despre ei în toată lumea.
 
 109
-00:06:21,130 --> 00:06:24,120
+00:06:22,230 --> 00:06:25,220
 La Washington, la Viena, la Londra.
 
 110
-00:06:24,320 --> 00:06:29,360
+00:06:25,420 --> 00:06:30,460
 Austria îl judecă pe pilot. Fiindcă
 a luat avionul fără voie: trei luni,
 
 111
-00:06:29,380 --> 00:06:30,530
+00:06:30,480 --> 00:06:31,630
 cu suspendare.
 
 112
-00:06:30,730 --> 00:06:34,280
+00:06:31,830 --> 00:06:35,380
 Dar cancelarul Bruno Kreisky
 refuză să-i dea înapoi.
 
 113
-00:06:34,830 --> 00:06:37,030
+00:06:35,930 --> 00:06:38,130
 În România, sunt condamnați în lipsă.
 
 114
-00:06:37,050 --> 00:06:39,580
+00:06:38,150 --> 00:06:40,680
 În jur de 20 de ani fiecare.
 
 115
-00:06:39,780 --> 00:06:41,520
+00:06:40,880 --> 00:06:42,620
 Rudelor rămase le scotocesc casele.
 
 116
-00:06:41,540 --> 00:06:47,810
+00:06:42,640 --> 00:06:48,910
 Le opresc scrisorile. Le iau
 fotografiile de familie: 121.
 
 117
-00:06:48,360 --> 00:06:51,460
+00:06:49,460 --> 00:06:52,560
 Una dintre scrisori e a
 unui adolescent din avion.
 
 118
-00:06:51,480 --> 00:06:56,110
+00:06:52,580 --> 00:06:57,210
 Scria acasă cum e dincolo. A
 rămas în arhiva Securității.
 
 119
-00:06:56,860 --> 00:06:59,920
+00:06:57,960 --> 00:07:01,020
 Iar unul dintre frați zburase
 doar cu cei doi copii.
 
 120
-00:06:59,940 --> 00:07:02,150
+00:07:01,040 --> 00:07:03,250
 Soția lui rămăsese acasă.
 
 121
-00:07:03,700 --> 00:07:06,150
+00:07:04,800 --> 00:07:07,250
 În octombrie, pleacă toți în Australia.
 
 122
-00:07:06,350 --> 00:07:08,790
+00:07:07,450 --> 00:07:09,890
 Aurel zboară mai departe. Tot jos.
 
 123
-00:07:08,810 --> 00:07:10,880
+00:07:09,910 --> 00:07:11,980
 Tot deasupra câmpurilor.
 
 124
-00:07:11,630 --> 00:07:15,530
+00:07:12,730 --> 00:07:16,630
 Pe 6 noiembrie, 1986,
 
 125
-00:07:15,550 --> 00:07:17,190
+00:07:16,650 --> 00:07:18,290
 avionul lui se prăbușește lângă Ballarat.
 
 126
-00:07:17,210 --> 00:07:19,440
+00:07:18,310 --> 00:07:20,540
 Avea 33 de ani.
 
 127
-00:07:19,640 --> 00:07:22,660
+00:07:20,740 --> 00:07:23,760
 Instructorul lui n-a crezut
 că a fost un accident.
 
 128
-00:07:22,680 --> 00:07:25,550
+00:07:23,780 --> 00:07:26,650
 Noi n-am găsit nicio
 dovadă că a fost altceva.
 
 129
-00:07:26,300 --> 00:07:30,330
+00:07:27,400 --> 00:07:31,430
 Dosarul arată însă că Securitatea
 îl urmărise până acolo.
 
 130
-00:07:31,280 --> 00:07:33,840
+00:07:32,380 --> 00:07:34,940
 Avionul cu care fugiseră
 s-a întors în România.
 
 131
-00:07:33,860 --> 00:07:37,230
+00:07:34,960 --> 00:07:38,330
 Vreo 70 de oameni l-au
 împins afară din porumb.
 
 132
-00:07:37,430 --> 00:07:38,620
+00:07:38,530 --> 00:07:39,720
 S-a întors gol.
 
 133
-00:07:39,970 --> 00:07:43,030
+00:07:41,070 --> 00:07:43,150
 Nouă ani mai târziu, granița s-a deschis.
 
 134
-00:07:43,050 --> 00:07:45,780
-Azi, drumul acela îl faci cu buletinul.
+00:07:43,170 --> 00:07:47,670
+Din 2007, drumul acela
+se face cu buletinul.
 
 135
-00:07:46,830 --> 00:07:49,210
+00:07:48,720 --> 00:07:51,100
 Cinci scaune. 20 de oameni.
 
 136
-00:07:49,230 --> 00:07:52,740
+00:07:51,120 --> 00:07:54,630
 Și un singur drum, mai jos decât copacii.
