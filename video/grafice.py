@@ -41,7 +41,7 @@ def cota(c,x0,y0,x1,y1,s,t,dy=-22,z=80):
     k=eo(pr(t,0,.7)); mx,my=(x0+x1)/2,(y0+y1)/2; line(c,mx-(mx-x0)*k,my-(my-y0)*k,mx+(x1-mx)*k,my+(y1-my)*k,ORG,1,5)
     for x,y in((x0,y0),(x1,y1)): line(c,x-(14 if x0==x1 else 0),y-(14 if y0==y1 else 0),x+(14 if x0==x1 else 0),y+(14 if y0==y1 else 0),ORG,k,5)
     text(c,s,mx+(28 if x0==x1 else 0),my+(26 if x0==x1 else dy),z,INK,eo(pr(t,.35,.3)),B,"l" if x0==x1 else "c",2)
-def cote(c,t,d,T): _bg(c,t); s=62; _an2sus(c,W/2,560,s,eo(t/.4)); cota(c,W/2-9.09*s,300,W/2+9.09*s,300,"18 metri",t-.3); cota(c,W/2+10.2*s,560-4.4*s,W/2+10.2*s,560+8.3*s,"",t-1.0); q=at(T,"e5b03","motor,",3.); text(c,"1 MOTOR · 1.000 CP",W/2-4.4*s,980,90,ORG,eo(pr(t,q-.2,.3)),B,"c",3)
+def cote(c,t,d,T): _bg(c,t); s=48; _an2sus(c,W/2,470,s,eo(t/.4)); cota(c,W/2-9.09*s,205,W/2+9.09*s,205,"18 metri",t-.3); cota(c,W/2+10.2*s,470-4.4*s,W/2+10.2*s,470+8.3*s,"",t-1.0); q=at(T,"e5b03","motor,",3.); text(c,"1 MOTOR · 1.000 CP",W/2-4.4*s,980,90,ORG,eo(pr(t,q-.2,.3)),B,"c",3)
 def sfecla(c,t,d,T): _bg(c,t); text(c,"„BOMBARDIERUL",W/2,480,190,INK,eo(pr(t,.5,.3)),B,"c",5); text(c,"DE SFECLĂ”",W/2,680,230,ORG,eo(pr(t,.8,.3)),B,"c",5); nota(c,"porecla dată de austrieci",t,1.1)
 def traseu(c,t,d,T): _bg(c,t); P=cam((21.0-.8*eo(t/d),46.5),215-10*t/d,.55,.52); harta(c,P,"ro",COL,1.); tari(c,P); loc(c,P,ARAD,"Arad",t-.1,26,14)
 def traseu2(c,t,d,T):
