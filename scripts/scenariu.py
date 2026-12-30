@@ -93,7 +93,7 @@ j|N|Instructorul lui n-a crezut că a fost un accident. Noi n-am găsit nicio do
 j|N|Dosarul arată însă că Securitatea îl urmărise până acolo.|o foaie cu un punct pe harta Australiei
 j|N|Avionul cu care fugiseră s-a întors în România. Vreo șaptezeci de oameni l-au împins afară din porumb.|oameni împing aripile
 j|N|S-a întors gol.|scaunele goale, o jucărie pe podea
-j|N|Nouă ani mai târziu, granița s-a deschis. Azi, drumul acela îl faci cu buletinul.|bariera ridicată, mașini care trec fără să oprească
+j|N|Nouă ani mai târziu, granița s-a deschis. Din 2007, drumul acela se face cu buletinul.|bariera ridicată, mașini care trec fără să oprească
 j|N|Cinci scaune. Douăzeci de oameni. Și un singur drum, mai jos decât copacii.|avionul trece razant peste cameră, spre soare
 """
 def rows():

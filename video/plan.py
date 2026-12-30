@@ -91,7 +91,7 @@ j04 | r5_casca; r5_lupa@noi
 j05 | r5_umbra_aus; g:australia2@până
 j06 | j06_imping; r5_umeri@l
 j07 | j07_gol
-j08 | j08_vama; r5_buletin@azi
+j08 | j08_vama; r5_buletin@din
 j09 | r5_scaune; m_an2_final@și
 T | m_an2_titlu
 Z | g:end2
