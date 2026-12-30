@@ -5,21 +5,21 @@ a01 | m_an2_porn*0.2; a06_masini@un~right!fog
 a02 | m_an2_constr*0.3; a02_urca@urcă~in!fog
 a03 | a03_mana; e03_brate@cel~in!dust
 a04 | m_an2_porn*2.6
-a05 | m_an2_porn*4.4; g:incercari@se
-a06 | a06_masini~in!fog
+a05 | m_an2_porn*4.4; g:incercari+1.2
+a06 | a06_masini~in!fog; a02_urca@drum~right*2.6!fog
 a07 | a07_receptor
 a08 | m_an2_razant*0.2; m_an2_cabluri+3.4*0.4
 b01 | b01_pilot; m_an2_porumb@meseria*0.1
 b02 | m_an2_constr*0.2; m_an2_constr+3.2*3.6; m_an2_jos@dar*0.6
-b03 | g:cote; g:sfecla@austriecii
-b04 | b04_masa
+b03 | g:cote; m_an2_constr+3.0*3.4; g:sfecla@austriecii
+b04 | b04_masa; b04_masa@iar~in*2.4
 b05 | b05_granita; b05_granita@sau~in*2.0
 b06 | b06_cana; b06_cana@dacă~in*2.2
-b07 | b07_maini
+b07 | b07_maini; b07_maini@pleacă~in*2.4
 b08 | g:traseu; g:traseu2@peste
 b09 | b09_calendar; b04_masa@timp~right*3.0
 b10 | b10_perdea~in
-c01 | c01_ac; c01_ac@e~in*2.0
+c01 | c01_ac; c01_ac+1.5~in*2.6
 c02 | c02_butoaie; g:litri@până
 c03 | c03_registru
 c04 | b01_pilot~left*3.6; c04_furtun@și
@@ -29,11 +29,11 @@ c07 | c07_cheie
 d01 | g:ora2; d01_disc@la
 d02 | d02_umbra~in
 d03 | d04_birou~left*0.6; d03_coridor@pe
-d04 | d04_birou~in*2.8; d05_furca@i~left
+d04 | d04_birou~in*2.8; d05_furca@îi~left
 d05 | d05_furca~in*2.2
 d06 | d06_faruri
 d07 | a07_receptor~in*2.2; d05_furca@care~right*4.0
-d08 | d08_dosar; m_an2_decolare@când*2.0
+d08 | d08_dosar; d08_dosar@când~in*2.6; m_an2_decolare+4.4*2.0
 e01 | m_an2_porn*3.4; g:ora655@a
 e02 | g:sectiune; e02_interior@copiii
 e03 | g:paisprezece
@@ -71,25 +71,25 @@ h12 | h12_usa~in*2.4
 h13 | h11_fermier~in*3.0
 h14 | h14_coboara
 h15 | h15_sticla; h15_han@satul
-h16 | h17_libertate
+h16 | h17_libertate; h17_libertate@răspunde~right*2.4
 h17 | h17_libertate~in*2.6
-h18 | h18_cabina; h18_cabina@unor~in*2.4
+h18 | h18_cabina; h18_cabina@unor~in*2.4; c05_becuri@să~right*2.0
 h19 | d02_umbra~right*3.0; a07_receptor@sunaseră~left*3.6
 i01 | g:piratul; i01_stampila@acțiunea
 i02 | i02_mapa; i02_mapa@ambasadorul~in*2.6
-i03 | g:lumea
+i03 | d08_dosar~right*4.0; g:lumea@la
 i04 | i04_tribunal; g:trei_luni@trei
 i05 | i05_inapoi
 i06 | i06_scaune; g:douazeci@în#2
-i07 | i07_poze; g:poze121@o
-i08 | i08_plic; i08_plic@a#2~in*2.6
+i07 | i07_poze; i07_poze@le#2~in*2.8; g:poze121@121
+i08 | i08_plic; i08_plic@scria~in*2.6; d08_dosar@arhiva~left*3.4
 i09 | i09_scaun; i09_scaun@soția~in*2.8
 j01 | j01_australia; g:australia@în#2
 j02 | j02_lan; m_an2_jos@tot#2*5.0
-j03 | j03_iarba; g:ani33@avea
+j03 | j03_iarba; j03_iarba+3.0~right*2.4; g:ani33@avea
 j04 | j03_iarba~in*2.6; d08_dosar@noi~in*3.0
 j05 | d08_dosar~left*4.6; g:australia2@până
-j06 | j06_imping; j06_imping@l-au~in*2.6
+j06 | j06_imping; j06_imping@l~in*2.6
 j07 | j07_gol
 j08 | j08_vama; j08_vama@azi~in*2.8
 j09 | j07_gol~in*2.6; m_an2_razant@și*2.6
