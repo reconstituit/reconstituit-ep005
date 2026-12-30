@@ -54,8 +54,8 @@ g04 | m_an2_sus*2.0
 g05 | g05_harta; g:harta_gata@de
 g06 | g06_deal; g:radar2@pentru
 g07 | g07_elicopter
-g08 | g07_elicopter~in*2.2
-g09 | g07_elicopter~left*4.0
+g08 | e03_brate~in*3.0
+g09 | g07_elicopter+2.2~left*3.2
 h01 | h02_dealuri; g:traseu3@acum
 h02 | g:cercuri; m_an2_sus@deasupra*3.6
 h03 | e02_interior~right*4.0; e03_brate+3.0~left*2.0; h02_dealuri@și~left*3.0

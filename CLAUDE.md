@@ -1,3 +1,6 @@
 # CLAUDE.md: Reconstituit ep. 005 (evadarea cu AN-2)
 Regulile canalului: `reconstituit-core/CLAUDE.md` și `docs/adr/`. Fapte: `research/fapte.md`. Scenariul (sursa unică): `scripts/scenariu.py`. Vocea: `reconstituit-core renders:voice/ep005`.
 Ales de Claude la cererea proprietarului (30 dec 2026, 01:11: „alegi un subiect, îl faci perfect”). AN-2 în 3D doar după planuri (ADR 008). Persoanele reale: fără chip. Publicarea: proprietarul.
+
+## Stadiu (30 dec, 04:55)
+Filmul e gata: Release `ep005-render-3` (render-2 plus elicopterul care nu se mai repetă trei planuri la rând). Pachet: `episodes/publish/005-*`, miniaturi `thumbnails/`. Nepublicat; titlul și miniatura le alege proprietarul.
