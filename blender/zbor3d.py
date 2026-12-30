@@ -1,7 +1,23 @@
 """Scenele de zbor ale ep. 005 (modelul: an2.py, după plan). PLAN=m_an2_porn | m_an2_decolare | m_an2_jos | m_an2_razant | m_an2_cabluri | m_an2_porumb | m_an2_sus | m_an2_constr ; sufix _v = vertical"""
 import bpy,math,os,sys,random
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-NUME=os.environ.get("PLAN","m_an2_jos"); VERT=NUME.endswith("_v"); PL=NUME[:-2] if VERT else NUME; os.environ["PLAN"]="m_racheta"
+# unghiuri noi: nume -> (scena de bază, decalaj în secunde, cameră(t,x,y,z), ruliu, ridicare)
+UNGHI={
+"m_an2_fata":("m_an2_constr",4.2,lambda t,x,y,z:((15-1.1*t,.9,1.3),(0,0,2.7),30),0,0),
+"m_an2_aripi":("m_an2_constr",4.2,lambda t,x,y,z:((5-1.2*t,-11.5,8.2),(-.5,0,3.0),27),0,0),
+"m_an2_motor":("m_an2_constr",4.2,lambda t,x,y,z:((8.4-.4*t,-4.6+.3*t,3.1),(2.0,0,2.7),34),0,0),
+"m_an2_coada":("m_an2_decolare",.8,lambda t,x,y,z:((x-16,-3.8,2.2),(x+6,0,2.4),28),0,0),
+"m_an2_roti":("m_an2_decolare",2.0,lambda t,x,y,z:((x+3.6,-5.0,.7),(x-.2,-.8,.8),30),0,0),
+"m_an2_desprinde":("m_an2_decolare",3.2,lambda t,x,y,z:((132,-13,1.3),(x,0,z+1.0),30),0,0),
+"m_an2_umbra":("m_an2_jos",.5,lambda t,x,y,z:((x-20,-10,z+15),(x+6,-3,0),28),0,0),
+"m_an2_lateral":("m_an2_jos",.6,lambda t,x,y,z:((x-10+1.2*t,-18,z+2.2),(x-1.5,0,z+.1),30),0,0),
+"m_an2_cerc":("m_an2_jos",1.5,lambda t,x,y,z:((x+13,-15,z-6),(x,0,z+.3),30),24,11),
+"m_an2_sub_fir":("m_an2_cabluri",2.4,lambda t,x,y,z:((190,-9,2.4),(x,0,z+2.8),24),0,0),
+"m_an2_ating":("m_an2_porumb",0,lambda t,x,y,z:((x+5,-10.8,1.2),(x-.6,0,1.7),27),0,0),
+"m_an2_porumb2":("m_an2_porumb",2.9,lambda t,x,y,z:((43,5.5,3.3),(x,y,2.0),28),0,0),
+"m_an2_final":("m_an2_jos",0,lambda t,x,y,z:((x-20,3.2,z-.7),(x+10,0,z+1.4),27),0,0),
+"m_an2_titlu":("m_an2_razant",0,lambda t,x,y,z:((52,-25,2.6),(x,0,z+.6),26),0,0)}
+NUME=os.environ.get("PLAN","m_an2_jos"); VERT=NUME.endswith("_v"); PL=NUME[:-2] if VERT else NUME; BZ,OFF,NC,RUL,SUS=UNGHI.get(PL,(PL,0,None,0,0)); PL=BZ; os.environ["PLAN"]="m_racheta"
 import maine as K, racheta3d as Q, an2 as A
 from mathutils import Vector as V, noise
 D=bpy.data; R=random.Random(1980); ss=Q.ss; mix=Q.mix; nod=Q.nod; W0=44.   # ~160 km/h
@@ -138,6 +154,9 @@ def main():
         if PL!="m_an2_porn": return 28.,28.*t
         g=lambda t:(5.5*ss((t-.35)/.8)*(1-ss((t-1.75)/1.0)) if t<3.1 else 7.*ss((t-3.25)/.8)*(1-ss((t-4.85)/1.1))); return g(t),sum(g(i*t/200)*t/200 for i in range(200))
     def stare(t):
+        t+=OFF; stare0(t)
+        if SUS: root.location.z+=SUS; root.rotation_euler.x+=math.radians(RUL)
+    def stare0(t):
         n,u=rpm(t); EL.rotation_euler=(u*2*math.pi,0,0); DK.hide_render=n<7.5; [setattr(o,"hide_render",n>=9 and not o.name.startswith("con")) for o in EL.children]
         bob=.12*math.sin(t*1.9)+.05*math.sin(t*4.7); rol=math.radians(1.3*math.sin(t*1.3)); 
         if PL=="m_an2_porn": tr=.012*n/6*math.sin(t*46); root.location=(0,0,H0-.0+tr); root.rotation_euler=(tr*.3,-A.PANTA,0); 
@@ -163,6 +182,7 @@ def main():
             for i,(o,m) in enumerate(X["ap"]): o.location=(root.location.x-3.2,root.location.y+(-1.8 if i else 1.8),.5); m.node_tree.nodes["K"].inputs[1].default_value=.7*ss((t-1.1)/.2)*(1-ss((t-4.4)/.9)); m.node_tree.nodes["N"].inputs["W"].default_value=t*2+i*5
     def cam(t):
         x,yy,z=root.location; u=ss(t/6)
+        if NC: return NC(t,x,yy,z)
         if PL=="m_an2_porn": return ((mix((8.6,-5.6,.75),(7.6,-6.3,.95),u),(.6,-.5,2.6),30) if not VERT else (mix((8.8,-4.6,.7),(8.0,-5.2,.9),u),(.9,-.3,3.0),25))
         if PL=="m_an2_decolare": return ((x+mix((9,),(3,),u)[0],-10.5,1.05),(x-.6,0,2.3+(z-H0)*.75),30) if not VERT else ((x+10-4*u,-8.6,.95),(x-.5,0,2.9+(z-H0)*.8),25)
         if PL=="m_an2_jos": return ((x+mix((13,),(2,),u)[0],mix((-15,),(-18,),u)[0],mix((4.8,),(6.6,),u)[0]),(x-1.4,0,z-.1),29) if not VERT else ((x+15-6*u,-9.5-3*u,4.6+1.2*u),(x-1,0,z+.4),25)
