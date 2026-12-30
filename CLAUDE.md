@@ -4,3 +4,5 @@ Ales de Claude la cererea proprietarului (30 dec 2026, 01:11: „alegi un subiec
 
 ## Stadiu (30 dec, 04:55)
 Filmul e gata: Release `ep005-render-3` (render-2 plus elicopterul care nu se mai repetă trei planuri la rând). Pachet: `episodes/publish/005-*`, miniaturi `thumbnails/`. Nepublicat; titlul și miniatura le alege proprietarul.
+
+**4K (30 dec, 12:00):** Release `ep005-4k-1`, 8:03, verificat pe cadre și sunet. Pachetul: `episodes/publish/`, miniaturi `thumbnails/`. Nepublicat; publicarea o decide proprietarul.
